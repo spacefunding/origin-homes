@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/modernist-33bf3b7e-d316-4495-87a0-da7e78cc55cb/styles.css">
+<script src="_ds/modernist-33bf3b7e-d316-4495-87a0-da7e78cc55cb/_ds_bundle.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Origin · Luxury homes, built in our factory</title>
+<meta name="description" content="Origin designs and builds luxury mirror homes in our own factory: the Reflecta ADU, Studio and Resort Home. Delivered anywhere for up to 60% less than building on site.">
+<link rel="icon" href="logo/favicon.svg">
+<link rel="canonical" href="https://originhomes.studio/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Origin">
+<meta property="og:title" content="Origin · Luxury mirror homes, built in our factory">
+<meta property="og:description" content="The Reflecta ADU, Studio and Resort Home. Built in our own factory, delivered anywhere, up to 60% less than building on site.">
+<meta property="og:url" content="https://originhomes.studio/">
+<meta property="og:image" content="https://originhomes.studio/opengraph-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Origin Journal" href="/blog/rss.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://originhomes.studio/#org","name":"Origin","url":"https://originhomes.studio/","logo":"https://originhomes.studio/logo/mark-gradient.svg","description":"Origin designs and builds luxury mirror homes in its own factory and delivers them anywhere in the world. Home of Reflecta.","founder":{"@type":"Person","name":"Jose Ruiz"}},{"@type":"WebSite","@id":"https://originhomes.studio/#site","url":"https://originhomes.studio/","name":"Origin","publisher":{"@id":"https://originhomes.studio/#org"}},{"@type":"Product","name":"Reflecta ADU","brand":{"@id":"https://originhomes.studio/#org"},"description":"A 20 m² mirrored guest house (ADU) built in Origin's factory and delivered complete.","offers":{"@type":"Offer","price":"55000","priceCurrency":"USD","availability":"https://schema.org/PreOrder","url":"https://originhomes.studio/#adu"}},{"@type":"Product","name":"Reflecta Studio","brand":{"@id":"https://originhomes.studio/#org"},"description":"A complete 28 m² mirror home with bedroom, bathroom and kitchen, built in Origin's factory.","offers":{"@type":"Offer","price":"75000","priceCurrency":"USD","availability":"https://schema.org/PreOrder","url":"https://originhomes.studio/#studio"}},{"@type":"Product","name":"Resort Home","brand":{"@id":"https://originhomes.studio/#org"},"description":"Custom mirror homes from 60 m² for hotels, resorts and glamping sites, 1 to 100 units.","url":"https://originhomes.studio/#resort"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #201e1d; font-family: 'Hanken Grotesk', 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: #ED6A11; } a:hover { color: #D45A08; }
+  input::placeholder { color: #8c8683; }
+  :focus-visible { outline: 2px solid #ED6A11; outline-offset: 2px; }
+  @keyframes oRise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+  @keyframes oFade { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes oPop { from { opacity: 0; transform: translateY(24px) scale(0.97); } to { opacity: 1; transform: none; } }
+  @keyframes oSpin { to { transform: rotate(360deg); } }
+  @keyframes oBar { from { transform: translateY(110%); } to { transform: none; } }
+  @media (max-width: 860px) { [data-hide-sm] { display: none !important; } }
+</style>
+</helmet>
+<div style="font-family: 'Hanken Grotesk', 'Helvetica Neue', Arial, sans-serif; color: #ffffff; background: #201e1d; overflow-x: clip;">
+
+  <div ref="{{ progressRef }}" style="position: fixed; top: 0; left: 0; height: 3px; width: 0; background: linear-gradient(90deg, #E85A0C, #F5B01A); z-index: 45;"></div>
+
+  <header style="position: fixed; top: 0; left: 0; right: 0; z-index: 40; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 14px clamp(16px, 4vw, 44px); background: rgba(32,30,29,0.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,0.08);">
+    <a href="#top" style="display: flex; align-items: center; gap: 10px; color: #ffffff; text-decoration: none;">
+      <img src="logo/mark-gradient.svg" alt="" style="width: 26px; height: 26px; display: block;">
+      <span style="font-weight: 700; font-size: 17px; letter-spacing: 0.2em;">ORIGIN</span>
+    </a>
+    <nav data-hide-sm="" style="display: flex; gap: 4px; font-size: 15px; font-weight: 600;">
+      <a href="#adu" style="color: #ffffff; text-decoration: none; padding: 8px 14px; border-radius: 4px;" style-hover="background: rgba(255,255,255,0.1); color: #ffffff;">ADU</a>
+      <a href="#studio" style="color: #ffffff; text-decoration: none; padding: 8px 14px; border-radius: 4px;" style-hover="background: rgba(255,255,255,0.1); color: #ffffff;">Studio</a>
+      <a href="#resort" style="color: #ffffff; text-decoration: none; padding: 8px 14px; border-radius: 4px;" style-hover="background: rgba(255,255,255,0.1); color: #ffffff;">Resort Home</a>
+      <a href="#villas" style="color: #ffffff; text-decoration: none; padding: 8px 14px; border-radius: 4px;" style-hover="background: rgba(255,255,255,0.1); color: #ffffff;">Villas</a>
+      <a href="#learn" style="color: #ffffff; text-decoration: none; padding: 8px 14px; border-radius: 4px;" style-hover="background: rgba(255,255,255,0.1); color: #ffffff;">Learn</a>
+      <a href="/blog" style="color: #ffffff; text-decoration: none; padding: 8px 14px; border-radius: 4px;" style-hover="background: rgba(255,255,255,0.1); color: #ffffff;">Blog</a>
+      <a href="/story" style="color: #ffffff; text-decoration: none; padding: 8px 14px; border-radius: 4px;" style-hover="background: rgba(255,255,255,0.1); color: #ffffff;">Our story</a>
+    </nav>
+    <button onClick="{{ openGuide }}" style="font: inherit; font-size: 13px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #ED6A11; border: 0; border-radius: 4px; padding: 11px 18px; cursor: pointer; white-space: nowrap;" style-hover="background: #D45A08;">Free guide</button>
+  </header>
+
+  <section id="top" style="position: relative; height: 100svh; min-height: 620px; overflow: hidden; background: #201e1d;">
+    <video ref="{{ vidRef }}" src="assets/hero.mp4" autoplay="" muted="" loop="" playsinline="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;"></video>
+    <div style="position: absolute; inset: 0; background: linear-gradient(rgba(20,18,17,0.25), rgba(20,18,17,0) 30%, rgba(20,18,17,0.15) 55%, rgba(20,18,17,0.85));"></div>
+    <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 0 clamp(20px, 5vw, 72px) clamp(40px, 9vh, 96px); display: flex; flex-direction: column; gap: 22px; animation: oRise 1s cubic-bezier(0.22,1,0.36,1) both;">
+      <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #F5B01A;">Factory-built luxury homes</span>
+      <h1 style="margin: 0; font-size: clamp(48px, 8vw, 128px); font-weight: 700; line-height: 0.92; letter-spacing: -0.05em; max-width: 12ch; text-wrap: balance;">Luxury homes, built like cars.</h1>
+      <p style="margin: 0; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.5; color: #e9e5e2; max-width: 600px; text-wrap: pretty;">Designed, engineered and finished in our own factory. Delivered anywhere for up to 60% less than building on site.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+        <a href="#adu" style="font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: #ffffff; background: #ED6A11; border-radius: 4px; padding: 16px 28px; min-width: 200px; text-align: center; box-sizing: border-box;" style-hover="background: #D45A08; color: #ffffff;">Explore homes</a>
+        <button onClick="{{ openGuide }}" style="font: inherit; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #201e1d; background: rgba(255,255,255,0.92); border: 0; border-radius: 4px; padding: 16px 28px; min-width: 200px; cursor: pointer;" style-hover="background: #ffffff;">Get the free guide</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="adu" style="position: relative; min-height: 100svh; scroll-margin-top: 0; overflow: hidden; background: #201e1d; display: flex; align-items: flex-end;">
+    <img data-reveal="zoom" src="web/adu-coast.jpg" alt="Two Reflecta ADUs among pines, mirrored walls reflecting the ocean" loading="lazy" style="transform-origin: 50% 60%; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(rgba(20,18,17,0.4), rgba(20,18,17,0) 28%, rgba(20,18,17,0) 48%, rgba(20,18,17,0.85));"></div>
+    <div style="position: relative; width: 100%; box-sizing: border-box; padding: 120px clamp(20px, 5vw, 72px) clamp(40px, 8vh, 88px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 28px clamp(32px, 5vw, 80px); align-items: end;">
+      <div style="display: flex; flex-direction: column; gap: 16px;">
+        <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #F5B01A;">01 · The mirror ADU</span>
+        <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(44px, 6.4vw, 100px); font-weight: 700; line-height: 0.94; letter-spacing: -0.05em;">Reflecta ADU</h2>
+        <p data-reveal="up" data-delay="200" style="margin: 0; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.5; color: #e9e5e2; max-width: 520px;">A mirrored guest house for your backyard. It reflects the garden around it, so it adds a home without taking away the view.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 22px;">
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 2px solid rgba(255,255,255,0.5);">
+          <div style="padding: 14px 12px 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(24px, 2.4vw, 34px); font-weight: 700; letter-spacing: -0.03em;">20 m²</span><span style="font-size: 14px; color: #e9e5e2;">215 sq ft</span></div>
+          <div style="padding: 14px 12px 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(24px, 2.4vw, 34px); font-weight: 700; letter-spacing: -0.03em;">$55,000</span><span style="font-size: 14px; color: #e9e5e2;">starting price</span></div>
+          <div style="padding: 14px 0 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(24px, 2.4vw, 34px); font-weight: 700; letter-spacing: -0.03em;">90 days</span><span style="font-size: 14px; color: #e9e5e2;">to build</span></div>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <button onClick="{{ gateAdu }}" style="font: inherit; flex: 1 1 200px; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #ED6A11; border: 0; border-radius: 4px; padding: 16px 24px; cursor: pointer;" style-hover="background: #D45A08;">Get pricing and specs</button>
+          <button onClick="{{ gateCall }}" style="font: inherit; flex: 1 1 200px; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #201e1d; background: rgba(255,255,255,0.92); border: 0; border-radius: 4px; padding: 16px 24px; cursor: pointer;" style-hover="background: #ffffff;">Book a call</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio" style="position: relative; min-height: 100svh; overflow: hidden; background: #201e1d; display: flex; align-items: flex-end;">
+    <video src="https://cdn.reflecta.homes/reflecta/hero-v3b.mp4" autoplay="" muted="" loop="" playsinline="" preload="metadata" aria-label="Walk-through of the Reflecta Studio" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; background: #201e1d;"></video>
+    <div style="position: absolute; inset: 0; background: linear-gradient(rgba(20,18,17,0.4), rgba(20,18,17,0) 28%, rgba(20,18,17,0) 48%, rgba(20,18,17,0.85));"></div>
+    <div style="position: relative; width: 100%; box-sizing: border-box; padding: 120px clamp(20px, 5vw, 72px) clamp(40px, 8vh, 88px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 28px clamp(32px, 5vw, 80px); align-items: end;">
+      <div style="display: flex; flex-direction: column; gap: 16px;">
+        <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #F5B01A;">02 · The studio</span>
+        <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(44px, 6.4vw, 100px); font-weight: 700; line-height: 0.94; letter-spacing: -0.05em;">Reflecta Studio</h2>
+        <p data-reveal="up" data-delay="200" style="margin: 0; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.5; color: #e9e5e2; max-width: 520px;">A complete home in 28 m²: bedroom, bathroom and kitchen, with glass on every side. Live in it, or rent it out.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 22px;">
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 2px solid rgba(255,255,255,0.5);">
+          <div style="padding: 14px 12px 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(24px, 2.4vw, 34px); font-weight: 700; letter-spacing: -0.03em;">28 m²</span><span style="font-size: 14px; color: #e9e5e2;">301 sq ft</span></div>
+          <div style="padding: 14px 12px 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(24px, 2.4vw, 34px); font-weight: 700; letter-spacing: -0.03em;">$75,000</span><span style="font-size: 14px; color: #e9e5e2;">starting price</span></div>
+          <div style="padding: 14px 0 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(24px, 2.4vw, 34px); font-weight: 700; letter-spacing: -0.03em;">90 days</span><span style="font-size: 14px; color: #e9e5e2;">to build</span></div>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <button onClick="{{ gateStudio }}" style="font: inherit; flex: 1 1 200px; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #ED6A11; border: 0; border-radius: 4px; padding: 16px 24px; cursor: pointer;" style-hover="background: #D45A08;">Get pricing and specs</button>
+          <button onClick="{{ gateCall }}" style="font: inherit; flex: 1 1 200px; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #201e1d; background: rgba(255,255,255,0.92); border: 0; border-radius: 4px; padding: 16px 24px; cursor: pointer;" style-hover="background: #ffffff;">Book a call</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resort" style="position: relative; min-height: 100svh; overflow: hidden; background: #201e1d; display: flex; align-items: flex-end;">
+    <img data-reveal="zoom" src="web/resort-dunes.jpg" alt="Mirrored Reflecta units joined by lit boardwalks across a dune resort at sunset" loading="lazy" style="transform-origin: 50% 60%; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(rgba(20,18,17,0.4), rgba(20,18,17,0) 28%, rgba(20,18,17,0) 45%, rgba(20,18,17,0.88));"></div>
+    <div style="position: relative; width: 100%; box-sizing: border-box; padding: 120px clamp(20px, 5vw, 72px) clamp(40px, 8vh, 88px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 28px clamp(32px, 5vw, 80px); align-items: end;">
+      <div style="display: flex; flex-direction: column; gap: 16px;">
+        <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #F5B01A;">03 · For hotels and resorts</span>
+        <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(44px, 6.4vw, 100px); font-weight: 700; line-height: 0.94; letter-spacing: -0.05em;">Resort Home</h2>
+        <p data-reveal="up" data-delay="200" style="margin: 0; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.5; color: #e9e5e2; max-width: 520px;">Designed with you for your land, from 60 m² up. Order one suite or a whole resort, built in our factory and installed on site.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 22px;">
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 2px solid rgba(255,255,255,0.5);">
+          <div style="padding: 14px 12px 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(24px, 2.4vw, 34px); font-weight: 700; letter-spacing: -0.03em;">60 m²+</span><span style="font-size: 14px; color: #e9e5e2;">any size</span></div>
+          <div style="padding: 14px 12px 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(24px, 2.4vw, 34px); font-weight: 700; letter-spacing: -0.03em;">Custom</span><span style="font-size: 14px; color: #e9e5e2;">priced per project</span></div>
+          <div style="padding: 14px 0 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(24px, 2.4vw, 34px); font-weight: 700; letter-spacing: -0.03em;">1 to 100</span><span style="font-size: 14px; color: #e9e5e2;">units per order</span></div>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <button onClick="{{ gateResort }}" style="font: inherit; flex: 1 1 200px; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #ED6A11; border: 0; border-radius: 4px; padding: 16px 24px; cursor: pointer;" style-hover="background: #D45A08;">Start a project</button>
+          <button onClick="{{ gateResortGuide }}" style="font: inherit; flex: 1 1 200px; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #201e1d; background: rgba(255,255,255,0.92); border: 0; border-radius: 4px; padding: 16px 24px; cursor: pointer;" style-hover="background: #ffffff;">Resort guide</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="villas" style="position: relative; min-height: 100svh; overflow: hidden; background: #141211; display: flex; align-items: center;">
+    
+    <img src="logo/mark-gradient.svg" alt="" style="position: absolute; right: -12vw; top: 50%; width: min(70vw, 760px); transform: translateY(-50%); opacity: 0.22; animation: oSpin 120s linear infinite; pointer-events: none;">
+    <div style="position: relative; width: 100%; box-sizing: border-box; padding: 120px clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: 22px; max-width: 900px;">
+      <span style="display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #201e1d; background: #F5B01A; padding: 8px 14px; border-radius: 4px;">04 · Coming soon</span>
+      <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(48px, 7.4vw, 120px); font-weight: 700; line-height: 0.92; letter-spacing: -0.05em;">Origin Villas</h2>
+      <p style="margin: 0; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.5; color: #e9e5e2; max-width: 560px; text-wrap: pretty;">Multi-bedroom luxury homes, built the same way as every Origin home. Waitlist members see the floor plans and pricing first.</p>
+      <sc-if value="{{ villaOpen }}" hint-placeholder-val="{{ true }}">
+        <form onSubmit="{{ submitVilla }}" style="display: flex; flex-wrap: wrap; gap: 10px; margin: 0; max-width: 560px;">
+          <input type="email" required="" autocomplete="email" placeholder="you@email.com" aria-label="Email" value="{{ email }}" onChange="{{ setEmail }}" style="flex: 1 1 240px; min-width: 0; box-sizing: border-box; font: inherit; font-size: 17px; padding: 16px 18px; border: 2px solid rgba(255,255,255,0.3); border-radius: 4px; background: rgba(20,18,17,0.6); color: #ffffff; outline: none;" style-focus="border-color: #ED6A11;">
+          <button type="submit" style="font: inherit; flex: 0 0 auto; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #ED6A11; border: 0; border-radius: 4px; padding: 16px 26px; cursor: pointer;" style-hover="background: #D45A08;">Join the waitlist</button>
+        </form>
+      </sc-if>
+      <sc-if value="{{ villaDone }}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 700;"><span style="width: 30px; height: 30px; border-radius: 50%; background: #ED6A11; display: grid; place-items: center; font-size: 15px;">✓</span>You’re on the Villas waitlist.</div>
+      </sc-if>
+    </div>
+  </section>
+
+  <section id="why" style="scroll-margin-top: 60px; background: #f3f2f2; color: #201e1d; padding: clamp(72px, 10vw, 150px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: clamp(40px, 5vw, 64px);">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px clamp(40px, 6vw, 96px); align-items: end;">
+      <div style="display: flex; flex-direction: column; gap: 18px;">
+        <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #ED6A11;">Why Origin</span>
+        <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(38px, 5vw, 76px); font-weight: 700; line-height: 0.98; letter-spacing: -0.05em; text-wrap: balance;">We build homes the way Tesla builds cars.</h2>
+      </div>
+      <p data-reveal="up" data-delay="200" style="margin: 0; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.6; color: #3d3937; text-wrap: pretty;">One factory, one team, one price. Frame, glass, plumbing, wiring and finishes are all done indoors, so there are no contractors to chase and no middlemen to pay.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); border-top: 2px solid #201e1d;">
+      <div data-reveal="up" style="padding: 28px 28px 0 0; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: clamp(56px, 6vw, 96px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.9; color: #ED6A11;"><span data-count="60">60</span>%</span><span style="font-size: 18px; color: #3d3937;">less than building on site</span></div>
+      <div data-reveal="up" style="padding: 28px 28px 0 0; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: clamp(56px, 6vw, 96px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.9; color: #ED6A11;"><span data-count="90">90</span></span><span style="font-size: 18px; color: #3d3937;">days from order to delivery</span></div>
+      <div data-reveal="up" data-delay="200" style="padding: 28px 0 0 0; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: clamp(56px, 6vw, 96px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.9; color: #ED6A11;">0</span><span style="font-size: 18px; color: #3d3937;">contractors or middlemen</span></div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px;">
+      <div style="position: relative; min-height: 360px; overflow: hidden;"><img src="web/factory-1.jpg" alt="Mirror panels being fitted in the Origin factory" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+      <div style="display: flex; flex-direction: column; border-top: 2px solid #201e1d;">
+        <div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 12px; padding: 14px 0; border-bottom: 1px solid #d6d1ce; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #5f5a57;"><span></span><span>Building on site</span><span style="color: #ED6A11;">Origin</span></div>
+        <div data-reveal="up" data-delay="100" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 12px; padding: 18px 0; border-bottom: 1px solid #d6d1ce; font-size: 17px;"><span style="font-weight: 700;">Time</span><span style="color: #5f5a57;">12 to 24 months</span><span style="font-weight: 700;">90 days</span></div>
+        <div data-reveal="up" data-delay="200" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 12px; padding: 18px 0; border-bottom: 1px solid #d6d1ce; font-size: 17px;"><span style="font-weight: 700;">Who builds it</span><span style="color: #5f5a57;">A chain of contractors</span><span style="font-weight: 700;">One factory</span></div>
+        <div data-reveal="up" data-delay="300" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 12px; padding: 18px 0; border-bottom: 1px solid #d6d1ce; font-size: 17px;"><span style="font-weight: 700;">Price</span><span style="color: #5f5a57;">Grows as you build</span><span style="font-weight: 700;">Agreed upfront</span></div>
+        <div data-reveal="up" data-delay="400" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 12px; padding: 18px 0; border-bottom: 1px solid #d6d1ce; font-size: 17px;"><span style="font-weight: 700;">Quality</span><span style="color: #5f5a57;">Exposed to weather</span><span style="font-weight: 700;">Built indoors, inspected</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="position: relative; overflow: hidden; background: #141211; padding: clamp(80px, 11vw, 160px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: clamp(36px, 5vw, 64px);">
+    <div style="position: absolute; left: 50%; bottom: -20%; width: 160%; height: 100%; transform: translateX(-50%); background: radial-gradient(ellipse at 70% 100%, rgba(236,48,19,0.22), rgba(238,122,17,0.12) 35%, rgba(238,122,17,0) 65%); pointer-events: none;"></div>
+    <div aria-hidden="true" style="position: absolute; right: -2vw; top: clamp(40px, 6vw, 90px); font-size: clamp(120px, 24vw, 380px); font-weight: 800; letter-spacing: -0.07em; line-height: 0.8; color: transparent; -webkit-text-stroke: 2px rgba(238,122,17,0.22); pointer-events: none; white-space: nowrap;">+2,201%</div>
+    <div style="position: relative; display: flex; flex-direction: column; gap: 20px; max-width: 1100px;">
+      <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11;">The cost of a home</span>
+      <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(40px, 6.4vw, 104px); font-weight: 700; line-height: 0.96; letter-spacing: -0.05em; text-wrap: balance;">A new home costs <span style="background: linear-gradient(160deg, #E85A0C, #EE7A11 45%, #F5B01A); -webkit-background-clip: text; background-clip: text; color: transparent;"><span data-count="23">23</span>×</span> what it did in 1963.</h2>
+      <p data-reveal="up" data-delay="200" style="margin: 0; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.55; color: #c9c4c1; max-width: 640px; text-wrap: pretty;">From $18,050 to $415,400. The way homes are built barely changed. The price never stopped climbing.</p>
+    </div>
+    <div style="position: relative; border-top: 2px solid #3a3735; padding-top: 24px;">
+      <svg viewBox="0 0 1000 590" width="100%" style="display: block; overflow: visible;" aria-label="Median sales price of new US homes, 1963 to 2025">
+        <defs>
+          <linearGradient id="ocLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5B01A"></stop><stop offset="0.55" stop-color="#EE7A11"></stop><stop offset="1" stop-color="#EC3013"></stop></linearGradient>
+          <linearGradient id="ocFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EC3013" stop-opacity="0.5"></stop><stop offset="0.5" stop-color="#EE7A11" stop-opacity="0.18"></stop><stop offset="1" stop-color="#EE7A11" stop-opacity="0"></stop></linearGradient>
+          <filter id="ocGlow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"></feGaussianBlur></filter>
+        </defs>
+        <line x1="80" y1="426.4" x2="1000" y2="426.4" stroke="#2e2b29" stroke-width="1"></line><text x="0" y="431.4" font-size="15" fill="#8c8683" font-family="Hanken Grotesk, sans-serif">$100K</text><line x1="80" y1="312.7" x2="1000" y2="312.7" stroke="#2e2b29" stroke-width="1"></line><text x="0" y="317.7" font-size="15" fill="#8c8683" font-family="Hanken Grotesk, sans-serif">$200K</text><line x1="80" y1="199.1" x2="1000" y2="199.1" stroke="#2e2b29" stroke-width="1"></line><text x="0" y="204.1" font-size="15" fill="#8c8683" font-family="Hanken Grotesk, sans-serif">$300K</text><line x1="80" y1="85.5" x2="1000" y2="85.5" stroke="#2e2b29" stroke-width="1"></line><text x="0" y="90.5" font-size="15" fill="#8c8683" font-family="Hanken Grotesk, sans-serif">$400K</text>
+        <line x1="80" y1="540" x2="1000" y2="540" stroke="#c9c4c1" stroke-width="2"></line>
+        <text x="182.7" y="572" font-size="15" font-weight="600" fill="#c9c4c1" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">1970</text><text x="329.5" y="572" font-size="15" font-weight="600" fill="#c9c4c1" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">1980</text><text x="476.3" y="572" font-size="15" font-weight="600" fill="#c9c4c1" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">1990</text><text x="623.1" y="572" font-size="15" font-weight="600" fill="#c9c4c1" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">2000</text><text x="769.8" y="572" font-size="15" font-weight="600" fill="#c9c4c1" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">2010</text><text x="916.6" y="572" font-size="15" font-weight="600" fill="#c9c4c1" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">2020</text>
+        <path data-reveal="up" data-delay="1200" d="M80.0 519.5 L94.7 518.5 L109.4 517.1 L124.0 515.6 L138.7 514.1 L153.4 511.8 L168.1 510.9 L182.7 513.3 L197.4 511.3 L212.1 508.7 L226.8 503.0 L241.5 499.0 L256.1 495.4 L270.8 489.7 L285.5 484.4 L300.2 476.5 L314.8 468.7 L329.5 466.4 L344.2 461.6 L358.9 461.3 L373.5 454.3 L388.2 449.1 L402.9 444.2 L417.6 435.4 L432.3 421.0 L446.9 412.5 L461.6 403.2 L476.3 401.0 L491.0 403.7 L505.6 402.1 L520.3 396.3 L535.0 391.8 L549.7 388.3 L564.4 380.6 L579.0 375.2 L593.7 367.4 L608.4 358.0 L623.1 349.6 L637.7 343.3 L652.4 328.6 L667.1 321.7 L681.8 292.1 L696.5 271.2 L711.1 263.0 L725.8 261.6 L740.5 279.1 L755.2 294.9 L769.8 286.9 L784.5 284.4 L799.2 262.3 L813.9 237.5 L828.5 215.3 L843.2 205.7 L857.9 193.3 L872.6 173.6 L887.3 170.4 L901.9 176.1 L916.6 167.1 L931.3 104.8 L946.0 48.0 L960.6 55.3 L975.3 63.9 L990.0 68.0 L990.0 540 L80 540 Z" fill="url(#ocFill)"></path>
+        <path data-reveal="draw" data-delay="200" d="M80.0 519.5 L94.7 518.5 L109.4 517.1 L124.0 515.6 L138.7 514.1 L153.4 511.8 L168.1 510.9 L182.7 513.3 L197.4 511.3 L212.1 508.7 L226.8 503.0 L241.5 499.0 L256.1 495.4 L270.8 489.7 L285.5 484.4 L300.2 476.5 L314.8 468.7 L329.5 466.4 L344.2 461.6 L358.9 461.3 L373.5 454.3 L388.2 449.1 L402.9 444.2 L417.6 435.4 L432.3 421.0 L446.9 412.5 L461.6 403.2 L476.3 401.0 L491.0 403.7 L505.6 402.1 L520.3 396.3 L535.0 391.8 L549.7 388.3 L564.4 380.6 L579.0 375.2 L593.7 367.4 L608.4 358.0 L623.1 349.6 L637.7 343.3 L652.4 328.6 L667.1 321.7 L681.8 292.1 L696.5 271.2 L711.1 263.0 L725.8 261.6 L740.5 279.1 L755.2 294.9 L769.8 286.9 L784.5 284.4 L799.2 262.3 L813.9 237.5 L828.5 215.3 L843.2 205.7 L857.9 193.3 L872.6 173.6 L887.3 170.4 L901.9 176.1 L916.6 167.1 L931.3 104.8 L946.0 48.0 L960.6 55.3 L975.3 63.9 L990.0 68.0" fill="none" stroke="url(#ocLine)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" filter="url(#ocGlow)" opacity="0.55"></path>
+        <path data-reveal="draw" data-delay="200" d="M80.0 519.5 L94.7 518.5 L109.4 517.1 L124.0 515.6 L138.7 514.1 L153.4 511.8 L168.1 510.9 L182.7 513.3 L197.4 511.3 L212.1 508.7 L226.8 503.0 L241.5 499.0 L256.1 495.4 L270.8 489.7 L285.5 484.4 L300.2 476.5 L314.8 468.7 L329.5 466.4 L344.2 461.6 L358.9 461.3 L373.5 454.3 L388.2 449.1 L402.9 444.2 L417.6 435.4 L432.3 421.0 L446.9 412.5 L461.6 403.2 L476.3 401.0 L491.0 403.7 L505.6 402.1 L520.3 396.3 L535.0 391.8 L549.7 388.3 L564.4 380.6 L579.0 375.2 L593.7 367.4 L608.4 358.0 L623.1 349.6 L637.7 343.3 L652.4 328.6 L667.1 321.7 L681.8 292.1 L696.5 271.2 L711.1 263.0 L725.8 261.6 L740.5 279.1 L755.2 294.9 L769.8 286.9 L784.5 284.4 L799.2 262.3 L813.9 237.5 L828.5 215.3 L843.2 205.7 L857.9 193.3 L872.6 173.6 L887.3 170.4 L901.9 176.1 L916.6 167.1 L931.3 104.8 L946.0 48.0 L960.6 55.3 L975.3 63.9 L990.0 68.0" fill="none" stroke="url(#ocLine)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></path>
+        <line data-reveal="up" data-delay="600" x1="80.0" y1="519.5" x2="80.0" y2="540" stroke="#ED6A11" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.6"></line><circle data-reveal="up" data-delay="600" cx="80.0" cy="519.5" r="7" fill="#ED6A11"></circle><text data-reveal="up" data-delay="600" x="80.0" y="497.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Hanken Grotesk, sans-serif">$18,050</text><text data-reveal="up" data-delay="600" x="80.0" y="473.5" font-size="14" font-weight="600" fill="#ED6A11" letter-spacing="1.5" text-anchor="start" font-family="Hanken Grotesk, sans-serif">1963</text><line data-reveal="up" data-delay="950" x1="329.5" y1="466.4" x2="329.5" y2="540" stroke="#ED6A11" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.6"></line><circle data-reveal="up" data-delay="950" cx="329.5" cy="466.4" r="7" fill="#ED6A11"></circle><text data-reveal="up" data-delay="950" x="329.5" y="444.4" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">$64,750</text><text data-reveal="up" data-delay="950" x="329.5" y="420.4" font-size="14" font-weight="600" fill="#ED6A11" letter-spacing="1.5" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">1980</text><line data-reveal="up" data-delay="1300" x1="623.1" y1="349.6" x2="623.1" y2="540" stroke="#ED6A11" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.6"></line><circle data-reveal="up" data-delay="1300" cx="623.1" cy="349.6" r="7" fill="#ED6A11"></circle><text data-reveal="up" data-delay="1300" x="623.1" y="327.6" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">$167,550</text><text data-reveal="up" data-delay="1300" x="623.1" y="303.6" font-size="14" font-weight="600" fill="#ED6A11" letter-spacing="1.5" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">2000</text><line data-reveal="up" data-delay="1650" x1="946.0" y1="48.0" x2="946.0" y2="540" stroke="#ED6A11" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.6"></line><circle data-reveal="up" data-delay="1650" cx="946.0" cy="48.0" r="11" fill="#F5B01A"></circle><text data-reveal="up" data-delay="1650" x="930.0" y="26.0" font-size="22" font-weight="700" fill="#ffffff" text-anchor="end" font-family="Hanken Grotesk, sans-serif">$432,950</text><text data-reveal="up" data-delay="1650" x="930.0" y="2.0" font-size="14" font-weight="600" fill="#ED6A11" letter-spacing="1.5" text-anchor="end" font-family="Hanken Grotesk, sans-serif">2022</text>
+      </svg>
+    </div>
+    <div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); border-top: 2px solid #3a3735;">
+      <div data-reveal="up" style="padding: 24px 24px 0 0; display: flex; flex-direction: column; gap: 6px;"><span style="font-size: clamp(36px, 4vw, 56px); font-weight: 800; letter-spacing: -0.04em; line-height: 1;">$<span data-count="415400" data-money="1">415,400</span></span><span style="font-size: 16px; color: #c9c4c1;">median new US home, 2025</span></div>
+      <div data-reveal="up" data-delay="100" style="padding: 24px 24px 0 0; display: flex; flex-direction: column; gap: 6px;"><span style="font-size: clamp(36px, 4vw, 56px); font-weight: 800; letter-spacing: -0.04em; line-height: 1; color: #ED6A11;">+2,201%</span><span style="font-size: 16px; color: #c9c4c1;">since 1963</span></div>
+      <div data-reveal="up" data-delay="200" style="padding: 24px 0 0 0; display: flex; flex-direction: column; gap: 6px;"><span style="font-size: clamp(36px, 4vw, 56px); font-weight: 800; letter-spacing: -0.04em; line-height: 1; color: #F5B01A;">5.2%</span><span style="font-size: 16px; color: #c9c4c1;">average rise, every year, for 62 years</span></div>
+    </div>
+    <p style="position: relative; margin: 0; font-size: 14px; line-height: 1.5; color: #8c8683; max-width: 900px;">Median sales price of new houses sold in the United States, annual average. Source: U.S. Census Bureau and HUD, New Residential Sales (FRED series MSPUS). Dollars of each year, not adjusted for inflation.</p>
+  </section>
+
+  <section style="position: relative; overflow: hidden; background: #201e1d; padding: clamp(72px, 10vw, 150px) clamp(20px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px clamp(40px, 6vw, 96px); align-items: center;">
+    <div data-reveal="up" style="position: relative; width: 100%; min-height: 360px; height: min(80vh, 720px); overflow: hidden;"><img src="https://cdn.reflecta.homes/reflecta/story-hero-2.jpg" alt="Jose with a Reflecta frame and its mirrored wall inside the Origin factory" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+    <div style="display: flex; flex-direction: column; gap: 26px;">
+      <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #ED6A11;">Our story</span>
+      <blockquote data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(34px, 4.4vw, 64px); font-weight: 700; line-height: 1.02; letter-spacing: -0.045em; text-wrap: balance;">“I built 10 homes before I realized the entire industry was broken.”</blockquote>
+      <div data-reveal="up" data-delay="200" style="display: flex; align-items: center; gap: 14px;"><span data-reveal="grow" style="width: 48px; height: 2px; background: #ED6A11;"></span><span style="font-size: 17px; font-weight: 600; color: #e9e5e2;">Jose, Founder</span></div>
+      <p data-reveal="up" data-delay="300" style="margin: 0; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.6; color: #c9c4c1; max-width: 560px; text-wrap: pretty;">Every one took longer and cost more than planned. So we moved the building site into a factory, and started again from the beginning.</p>
+      <a data-reveal="up" data-delay="400" href="/story" style="align-self: flex-start; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: #201e1d; background: #ffffff; border-radius: 4px; padding: 16px 28px;" style-hover="background: #e9e5e2; color: #201e1d;">Read our story</a>
+    </div>
+  </section>
+
+  <section id="learn" style="scroll-margin-top: 60px; background: #201e1d; padding: clamp(72px, 10vw, 150px) clamp(20px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 48px clamp(40px, 6vw, 96px); align-items: start; position: relative; overflow: hidden;">
+    <div style="display: flex; flex-direction: column; gap: 22px; position: relative;">
+      <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #F5B01A;">Origin Academy · Free</span>
+      <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(40px, 5.4vw, 84px); font-weight: 700; line-height: 0.95; letter-spacing: -0.05em; text-wrap: balance;">Learn everything before you build.</h2>
+      <p data-reveal="up" data-delay="200" style="margin: 0; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.6; color: #c9c4c1; max-width: 520px; text-wrap: pretty;">A free 5-day email course. One short lesson a day on cost, land, permits, delivery and rental returns. Five minutes each.</p>
+      <sc-if value="{{ courseOpen }}" hint-placeholder-val="{{ true }}">
+        <form onSubmit="{{ submitCourse }}" style="display: flex; flex-direction: column; gap: 10px; margin: 0; max-width: 480px;">
+          <input type="email" required="" autocomplete="email" placeholder="you@email.com" aria-label="Email" value="{{ email }}" onChange="{{ setEmail }}" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 17px; padding: 16px 18px; border: 2px solid #4a4542; border-radius: 4px; background: #141211; color: #ffffff; outline: none;" style-focus="border-color: #ED6A11;">
+          <button type="submit" style="font: inherit; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #ED6A11; border: 0; border-radius: 4px; padding: 17px 24px; cursor: pointer;" style-hover="background: #D45A08;">Start the free course</button>
+          <span style="font-size: 13px; color: #8c8683;">No spam. Unsubscribe any time.</span>
+        </form>
+      </sc-if>
+      <sc-if value="{{ courseDone }}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 700;"><span style="width: 30px; height: 30px; border-radius: 50%; background: #ED6A11; display: grid; place-items: center; font-size: 15px;">✓</span>Lesson 1 is on its way to your inbox.</div>
+      </sc-if>
+    </div>
+    <div style="display: flex; flex-direction: column; border-top: 2px solid #4a4542; position: relative;">
+      <sc-for list="{{ lessons }}" as="l" hint-placeholder-count="5">
+        <div data-reveal="up" style="display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 16px; padding: 22px 0; border-bottom: 1px solid #3a3735; align-items: baseline;" style-hover="background: rgba(255,255,255,0.03);">
+          <span style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #ED6A11;">Day {{ l.n }}</span>
+          <span style="display: flex; flex-direction: column; gap: 4px;"><span style="font-size: 21px; font-weight: 700; letter-spacing: -0.02em;">{{ l.t }}</span><span style="font-size: 16px; line-height: 1.5; color: #c9c4c1;">{{ l.d }}</span></span>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="background: #f3f2f2; color: #201e1d; padding: clamp(72px, 10vw, 150px) clamp(20px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px clamp(40px, 6vw, 96px); align-items: center;">
+    <div style="display: flex; flex-direction: column; gap: 18px;">
+      <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #ED6A11;">Rental calculator</span>
+      <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(38px, 5vw, 72px); font-weight: 700; line-height: 0.98; letter-spacing: -0.05em; text-wrap: balance;">What could your Reflecta earn?</h2>
+      <p style="margin: 0; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.6; color: #3d3937; max-width: 500px;">Move the sliders to match your area. We’ll email you the full breakdown, with cleaning, fees and running costs.</p>
+    </div>
+    <div style="background: #ffffff; border: 2px solid #201e1d; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 26px;">
+      <label style="display: flex; flex-direction: column; gap: 10px;">
+        <span style="display: flex; justify-content: space-between; font-size: 15px; font-weight: 700;"><span>Nightly rate</span><span style="color: #ED6A11;">{{ rateLabel }}</span></span>
+        <input type="range" min="100" max="600" step="10" value="{{ rate }}" onChange="{{ setRate }}" style="width: 100%; accent-color: #ED6A11;">
+      </label>
+      <label style="display: flex; flex-direction: column; gap: 10px;">
+        <span style="display: flex; justify-content: space-between; font-size: 15px; font-weight: 700;"><span>Nights booked per month</span><span style="color: #ED6A11;">{{ nights }}</span></span>
+        <input type="range" min="5" max="28" step="1" value="{{ nights }}" onChange="{{ setNights }}" style="width: 100%; accent-color: #ED6A11;">
+      </label>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 2px solid #201e1d;">
+        <div style="padding: 18px 12px 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #5f5a57;">Per month</span><span style="font-size: clamp(34px, 3.6vw, 52px); font-weight: 800; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums;">{{ monthLabel }}</span></div>
+        <div style="padding: 18px 0 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #5f5a57;">Per year</span><span style="font-size: clamp(34px, 3.6vw, 52px); font-weight: 800; letter-spacing: -0.04em; line-height: 1; color: #ED6A11; font-variant-numeric: tabular-nums;">{{ yearLabel }}</span></div>
+      </div>
+      <span style="font-size: 13px; color: #5f5a57;">Booking revenue before costs. An estimate, not a promise of earnings.</span>
+      <button onClick="{{ gateCalc }}" style="font: inherit; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #201e1d; border: 0; border-radius: 4px; padding: 17px 24px; cursor: pointer;" style-hover="background: #3a3735;">Email me the full breakdown</button>
+    </div>
+  </section>
+
+  <section style="position: relative; overflow: hidden; background: #ED6A11; padding: clamp(72px, 10vw, 140px) clamp(20px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px clamp(40px, 6vw, 96px); align-items: end;">
+    <img src="logo/mark-white.svg" alt="" style="position: absolute; right: -8%; top: -45%; width: min(80vw, 860px); opacity: 0.13; pointer-events: none; animation: oSpin 90s linear infinite;">
+    <div style="position: relative; display: flex; flex-direction: column; gap: 16px;">
+      <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(44px, 6.4vw, 100px); font-weight: 700; line-height: 0.92; letter-spacing: -0.05em; text-wrap: balance;">Go back to where it all began.</h2>
+      <p style="margin: 0; font-size: 20px; line-height: 1.5; max-width: 480px;">Get the free Origin home guide: models, prices, and how to go from idea to keys.</p>
+    </div>
+    <sc-if value="{{ finalOpen }}" hint-placeholder-val="{{ true }}">
+      <form onSubmit="{{ submitFinal }}" style="position: relative; display: flex; flex-direction: column; gap: 10px; margin: 0; max-width: 480px;">
+        <input type="email" required="" autocomplete="email" placeholder="you@email.com" aria-label="Email" value="{{ email }}" onChange="{{ setEmail }}" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 17px; padding: 16px 18px; border: 0; border-radius: 4px; background: #ffffff; color: #201e1d;">
+        <button type="submit" style="font: inherit; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #201e1d; border: 0; border-radius: 4px; padding: 17px 24px; cursor: pointer;" style-hover="background: #3a3735;">Send me the guide</button>
+      </form>
+    </sc-if>
+    <sc-if value="{{ finalDone }}" hint-placeholder-val="{{ false }}">
+      <div style="position: relative; font-size: 22px; font-weight: 700;">The guide is on its way. Check your inbox.</div>
+    </sc-if>
+  </section>
+
+  <section id="journal" style="background: #f3f2f2; color: #201e1d; padding: clamp(64px, 9vw, 130px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: 40px;">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px;">
+      <div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px;">
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #ED6A11;">The Origin Journal</span>
+        <h2 style="margin: 0; font-size: clamp(38px, 5vw, 72px); font-weight: 700; line-height: 0.98; letter-spacing: -0.05em; text-wrap: balance;">Straight answers before you build.</h2>
+      </div>
+      <a href="/guides" style="font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #201e1d; border-radius: 4px; padding: 16px 22px; text-decoration: none;" style-hover="background: #ED6A11; color: #ffffff;">All articles</a>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 28px;">
+        <a href="/guides#adu-cost" style="display: flex; flex-direction: column; gap: 14px; color: #201e1d; text-decoration: none;" style-hover="color: #ED6A11;">
+          <div style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #e4e0de;"><img src="web/adu-coast.jpg" alt="" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+          <span style="font-size: 12px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #ED6A11;">Costs</span>
+          <span style="font-size: clamp(22px, 2vw, 28px); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance;">What a backyard ADU really costs in 2027</span>
+        </a>
+        <a href="/guides#where-the-60-goes" style="display: flex; flex-direction: column; gap: 14px; color: #201e1d; text-decoration: none;" style-hover="color: #ED6A11;">
+          <div style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #e4e0de;"><img src="web/factory-2.jpg" alt="" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+          <span style="font-size: 12px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #ED6A11;">Building</span>
+          <span style="font-size: clamp(22px, 2vw, 28px); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance;">Prefab vs. site-built: where the 60% goes</span>
+        </a>
+        <a href="/guides#glamping-rental-math" style="display: flex; flex-direction: column; gap: 14px; color: #201e1d; text-decoration: none;" style-hover="color: #ED6A11;">
+          <div style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #e4e0de;"><img src="web/resort-dunes.jpg" alt="" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+          <span style="font-size: 12px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #ED6A11;">Investing</span>
+          <span style="font-size: clamp(22px, 2vw, 28px); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance;">Can a mirror cabin pay for itself?</span>
+        </a>
+    </div>
+  </section>
+
+  <footer style="background: #141211; padding: 48px clamp(20px, 5vw, 72px) 36px; display: flex; flex-direction: column; gap: 32px; font-size: 15px; color: #c9c4c1;">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: center;">
+      <div style="display: flex; align-items: center; gap: 10px;"><img src="logo/mark-gradient.svg" alt="" style="width: 24px; height: 24px;"><span style="font-weight: 700; letter-spacing: 0.2em; color: #ffffff;">ORIGIN</span></div>
+      <nav style="display: flex; flex-wrap: wrap; gap: 6px 22px;">
+        <a href="#adu" style="color: #c9c4c1; text-decoration: none;" style-hover="color: #ffffff;">Reflecta ADU</a>
+        <a href="#studio" style="color: #c9c4c1; text-decoration: none;" style-hover="color: #ffffff;">Reflecta Studio</a>
+        <a href="#resort" style="color: #c9c4c1; text-decoration: none;" style-hover="color: #ffffff;">Resort Home</a>
+        <a href="#villas" style="color: #c9c4c1; text-decoration: none;" style-hover="color: #ffffff;">Villas</a>
+        <a href="#learn" style="color: #c9c4c1; text-decoration: none;" style-hover="color: #ffffff;">Free course</a>
+        <a href="/blog" style="color: #c9c4c1; text-decoration: none;" style-hover="color: #ffffff;">Blog</a>
+        <a href="/story" style="color: #c9c4c1; text-decoration: none;" style-hover="color: #ffffff;">Our story</a>
+      </nav>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid #3a3735; padding-top: 20px; font-size: 13px; color: #8c8683;"><span>© 2026 Origin. Home of Reflecta.</span><span>Prices are starting prices before delivery and installation.</span></div>
+  </footer>
+
+  <sc-if value="{{ barVisible }}" hint-placeholder-val="{{ false }}">
+    <div style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 35; background: #201e1d; border-top: 2px solid #ED6A11; padding: 12px clamp(16px, 4vw, 44px) calc(12px + env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; animation: oBar 0.5s cubic-bezier(0.22,1,0.36,1) both;">
+      <span style="font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 10px;"><img src="logo/mark-gradient.svg" alt="" style="width: 20px; height: 20px;">Free 5-day course: own a luxury home for up to 60% less.</span>
+      <form onSubmit="{{ submitBar }}" style="display: flex; gap: 8px; margin: 0; flex: 1 1 320px; max-width: 460px;">
+        <input type="email" required="" autocomplete="email" placeholder="you@email.com" aria-label="Email" value="{{ email }}" onChange="{{ setEmail }}" style="flex: 1; min-width: 0; font: inherit; font-size: 15px; padding: 11px 14px; border: 2px solid #4a4542; border-radius: 4px; background: #141211; color: #ffffff; outline: none;" style-focus="border-color: #ED6A11;">
+        <button type="submit" style="font: inherit; font-size: 13px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #ED6A11; border: 0; border-radius: 4px; padding: 0 16px; cursor: pointer; white-space: nowrap;" style-hover="background: #D45A08;">Start</button>
+        <button type="button" onClick="{{ closeBar }}" aria-label="Close" style="font: inherit; font-size: 22px; line-height: 1; color: #8c8683; background: none; border: 0; padding: 0 4px; cursor: pointer;" style-hover="color: #ffffff;">×</button>
+      </form>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ isWelcome }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ close }}" style="position: fixed; inset: 0; z-index: 60; background: rgba(14,13,12,0.72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: oFade 0.35s ease both;"></div>
+    <div role="dialog" aria-modal="true" aria-label="Free Origin home guide" style="position: fixed; z-index: 61; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(920px, calc(100vw - 24px)); max-height: calc(100svh - 24px); overflow-y: auto;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); background: #201e1d; color: #ffffff; box-shadow: 0 40px 120px rgba(0,0,0,0.5); animation: oPop 0.5s cubic-bezier(0.22,1,0.36,1) both;">
+        <div data-hide-sm="" style="position: relative; min-height: 520px; overflow: hidden;">
+          <img src="web/boardwalk.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;">
+          <div style="position: absolute; inset: 0; background: linear-gradient(rgba(20,18,17,0) 50%, rgba(20,18,17,0.8));"></div>
+          <div style="position: absolute; left: 28px; right: 28px; bottom: 26px; display: flex; flex-direction: column; gap: 6px;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #F5B01A;">Inside the guide</span><span style="font-size: 17px; line-height: 1.45;">Every model and price, real costs from idea to keys, and how owners rent them out.</span></div>
+        </div>
+        <div style="position: relative; padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; justify-content: center; gap: 18px;">
+          <button onClick="{{ close }}" aria-label="Close" style="position: absolute; top: 12px; right: 12px; width: 40px; height: 40px; font: inherit; font-size: 24px; line-height: 1; color: #c9c4c1; background: none; border: 0; cursor: pointer;" style-hover="color: #ffffff;">×</button>
+          <div style="display: flex; gap: 6px;"><span style="height: 3px; width: 36px; background: #ED6A11;"></span><span style="height: 3px; width: 36px; background: {{ dot2 }};"></span></div>
+          <sc-if value="{{ wStep1 }}" hint-placeholder-val="{{ true }}">
+            <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #F5B01A;">Free Origin home guide</span>
+            <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(30px, 3.4vw, 42px); font-weight: 700; line-height: 1; letter-spacing: -0.04em;">Which home are you dreaming of?</h2>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <sc-for list="{{ interestOpts }}" as="o" hint-placeholder-count="4">
+                <button onClick="{{ o.pick }}" style="font: inherit; display: flex; justify-content: space-between; align-items: center; gap: 12px; text-align: left; padding: 15px 18px; border: 2px solid #4a4542; border-radius: 4px; background: transparent; color: #ffffff; cursor: pointer;" style-hover="border-color: #ED6A11; background: rgba(237,106,17,0.08);"><span style="display: flex; flex-direction: column; gap: 2px;"><span style="font-size: 17px; font-weight: 700;">{{ o.label }}</span><span style="font-size: 14px; color: #c9c4c1;">{{ o.sub }}</span></span><span style="color: #ED6A11; font-size: 20px;">→</span></button>
+              </sc-for>
+            </div>
+          </sc-if>
+          <sc-if value="{{ wStep2 }}" hint-placeholder-val="{{ false }}">
+            <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #F5B01A;">{{ interestLabel }}</span>
+            <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(30px, 3.4vw, 42px); font-weight: 700; line-height: 1; letter-spacing: -0.04em;">Where should we send your guide?</h2>
+            <form onSubmit="{{ submitWelcome }}" style="display: flex; flex-direction: column; gap: 10px; margin: 0;">
+              <input autocomplete="given-name" placeholder="First name" aria-label="First name" value="{{ name }}" onChange="{{ setName }}" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 17px; padding: 15px 18px; border: 2px solid #4a4542; border-radius: 4px; background: #141211; color: #ffffff; outline: none;" style-focus="border-color: #ED6A11;">
+              <input type="email" required="" autocomplete="email" placeholder="you@email.com" aria-label="Email" value="{{ email }}" onChange="{{ setEmail }}" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 17px; padding: 15px 18px; border: 2px solid #4a4542; border-radius: 4px; background: #141211; color: #ffffff; outline: none;" style-focus="border-color: #ED6A11;">
+              <button type="submit" style="font: inherit; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #ED6A11; border: 0; border-radius: 4px; padding: 17px 24px; cursor: pointer;" style-hover="background: #D45A08;">Send my free guide</button>
+            </form>
+            <span style="font-size: 13px; line-height: 1.5; color: #8c8683;">You’ll also get our 5-day email course. Unsubscribe any time.</span>
+            <button onClick="{{ backWelcome }}" style="align-self: flex-start; font: inherit; font-size: 14px; color: #c9c4c1; background: none; border: 0; padding: 0; cursor: pointer;" style-hover="color: #ffffff;">← Back</button>
+          </sc-if>
+          <sc-if value="{{ wStep3 }}" hint-placeholder-val="{{ false }}">
+            <img src="logo/mark-gradient.svg" alt="" style="width: 56px; height: 56px; animation: oSpin 12s linear infinite;">
+            <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(30px, 3.4vw, 42px); font-weight: 700; line-height: 1; letter-spacing: -0.04em;">Check your inbox, {{ firstName }}.</h2>
+            <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #c9c4c1;">Your guide is on its way. Tomorrow: lesson 1, why a factory-built home costs up to 60% less.</p>
+            <button onClick="{{ close }}" style="font: inherit; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #201e1d; background: #ffffff; border: 0; border-radius: 4px; padding: 17px 24px; cursor: pointer;" style-hover="background: #e9e5e2;">Keep exploring</button>
+          </sc-if>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ isExit }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ close }}" style="position: fixed; inset: 0; z-index: 60; background: rgba(14,13,12,0.72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: oFade 0.35s ease both;"></div>
+    <div role="dialog" aria-modal="true" aria-label="Before you go" style="position: fixed; z-index: 61; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(560px, calc(100vw - 24px)); max-height: calc(100svh - 24px); overflow-y: auto;">
+      <div style="position: relative; overflow: hidden; background: #ED6A11; color: #ffffff; padding: clamp(32px, 5vw, 52px); display: flex; flex-direction: column; gap: 18px; box-shadow: 0 40px 120px rgba(0,0,0,0.5); animation: oPop 0.5s cubic-bezier(0.22,1,0.36,1) both;">
+        <img src="logo/mark-white.svg" alt="" style="position: absolute; right: -90px; top: -90px; width: 320px; opacity: 0.16; animation: oSpin 40s linear infinite; pointer-events: none;">
+        <button onClick="{{ close }}" aria-label="Close" style="position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; font: inherit; font-size: 24px; line-height: 1; color: #ffffff; background: none; border: 0; cursor: pointer;">×</button>
+        <span style="position: relative; font-size: 12px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase;">Before you go</span>
+        <h2 style="position: relative; margin: 0; font-size: clamp(34px, 4.4vw, 50px); font-weight: 700; line-height: 0.96; letter-spacing: -0.045em;">Take the guide with you.</h2>
+        <p style="position: relative; margin: 0; font-size: 17px; line-height: 1.5;">Every model, every price, and the real cost from idea to keys. Free, in your inbox now.</p>
+        <sc-if value="{{ exitOpen }}" hint-placeholder-val="{{ true }}">
+          <form onSubmit="{{ submitExit }}" style="position: relative; display: flex; flex-direction: column; gap: 10px; margin: 0;">
+            <input type="email" required="" autocomplete="email" placeholder="you@email.com" aria-label="Email" value="{{ email }}" onChange="{{ setEmail }}" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 17px; padding: 16px 18px; border: 0; border-radius: 4px; background: #ffffff; color: #201e1d;">
+            <button type="submit" style="font: inherit; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #201e1d; border: 0; border-radius: 4px; padding: 17px 24px; cursor: pointer;" style-hover="background: #3a3735;">Send me the guide</button>
+          </form>
+        </sc-if>
+        <sc-if value="{{ exitDone }}" hint-placeholder-val="{{ false }}">
+          <div style="position: relative; font-size: 20px; font-weight: 700;">Sent. Check your inbox.</div>
+        </sc-if>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ isGate }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ close }}" style="position: fixed; inset: 0; z-index: 60; background: rgba(14,13,12,0.72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: oFade 0.35s ease both;"></div>
+    <div role="dialog" aria-modal="true" aria-label="{{ gateTitle }}" style="position: fixed; z-index: 61; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(520px, calc(100vw - 24px)); max-height: calc(100svh - 24px); overflow-y: auto;">
+      <div style="position: relative; background: #f3f2f2; color: #201e1d; padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 16px; box-shadow: 0 40px 120px rgba(0,0,0,0.5); animation: oPop 0.45s cubic-bezier(0.22,1,0.36,1) both;">
+        <button onClick="{{ close }}" aria-label="Close" style="position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; font: inherit; font-size: 24px; line-height: 1; color: #5f5a57; background: none; border: 0; cursor: pointer;" style-hover="color: #201e1d;">×</button>
+        <img src="logo/mark-gradient.svg" alt="" style="width: 34px; height: 34px;">
+        <sc-if value="{{ gateForm }}" hint-placeholder-val="{{ true }}">
+          <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); font-weight: 700; line-height: 1; letter-spacing: -0.04em;">{{ gateTitle }}</h2>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #5f5a57;">{{ gateSub }}</p>
+          <form onSubmit="{{ submitGate }}" style="display: flex; flex-direction: column; gap: 10px; margin: 0;">
+            <input autocomplete="name" placeholder="Full name" aria-label="Full name" value="{{ name }}" onChange="{{ setName }}" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 17px; padding: 15px 18px; border: 2px solid #d6d1ce; border-radius: 4px; background: #ffffff; color: #201e1d; outline: none;" style-focus="border-color: #ED6A11;">
+            <input type="email" required="" autocomplete="email" placeholder="you@email.com" aria-label="Email" value="{{ email }}" onChange="{{ setEmail }}" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 17px; padding: 15px 18px; border: 2px solid #d6d1ce; border-radius: 4px; background: #ffffff; color: #201e1d; outline: none;" style-focus="border-color: #ED6A11;">
+            <sc-if value="{{ gatePhone }}" hint-placeholder-val="{{ false }}">
+              <input type="tel" autocomplete="tel" placeholder="Phone (optional)" aria-label="Phone" value="{{ phone }}" onChange="{{ setPhone }}" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 17px; padding: 15px 18px; border: 2px solid #d6d1ce; border-radius: 4px; background: #ffffff; color: #201e1d; outline: none;" style-focus="border-color: #ED6A11;">
+            </sc-if>
+            <button type="submit" style="font: inherit; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #ED6A11; border: 0; border-radius: 4px; padding: 17px 24px; cursor: pointer;" style-hover="background: #D45A08;">{{ gateCta }}</button>
+          </form>
+          <span style="font-size: 13px; color: #5f5a57;">We reply within one business day. No spam.</span>
+        </sc-if>
+        <sc-if value="{{ gateDone }}" hint-placeholder-val="{{ false }}">
+          <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(28px, 3.2vw, 38px); font-weight: 700; line-height: 1; letter-spacing: -0.04em;">{{ gateDoneTitle }}</h2>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #5f5a57;">{{ gateDoneSub }}</p>
+          <button onClick="{{ close }}" style="font: inherit; font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #201e1d; border: 0; border-radius: 4px; padding: 17px 24px; cursor: pointer;" style-hover="background: #3a3735;">Done</button>
+        </sc-if>
+      </div>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;popupDelay&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:5,&quot;min&quot;:0,&quot;max&quot;:60,&quot;unit&quot;:&quot;s&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Lead capture&quot;},&quot;exitIntent&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Lead capture&quot;},&quot;stickyBar&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Lead capture&quot;}}">
+// DEPLOY: paste your email provider / CRM webhook here. Empty = log to console only.
+// Live: every form posts to /api/subscribe (Vercel function -> beehiiv). In the editor preview it only logs.
+const LEAD_ENDPOINT = /originhomes\.studio$|vercel\.app$/.test(location.hostname) ? '/api/subscribe' : '';
+function sendLead(payload) {
+  const body = JSON.stringify({ ...payload, page: location.href, ts: new Date().toISOString() });
+  if (!LEAD_ENDPOINT) { console.info('[Origin lead]', body); return; }
+  try { fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, keepalive: true }).catch(() => {}); } catch (e) {}
+}
+const KEY = 'origin-site-v4';
+const money = n => '$' + Math.round(n).toLocaleString('en-US');
+const GATES = {
+  adu: { title: 'Reflecta ADU pricing and specs', sub: 'Price list, floor plan and full spec sheet, sent to your inbox.', cta: 'Send me the specs', done: 'Specs on the way.', doneSub: 'Check your inbox for the Reflecta ADU price list and floor plan.' },
+  studio: { title: 'Reflecta Studio pricing and specs', sub: 'Price list, floor plan and full spec sheet, sent to your inbox.', cta: 'Send me the specs', done: 'Specs on the way.', doneSub: 'Check your inbox for the Reflecta Studio price list and floor plan.' },
+  resort: { title: 'Start your resort project', sub: 'Tell us how to reach you. Our team will contact you to talk about your land, the number of units and your timeline.', cta: 'Start my project', phone: true, done: 'Thank you.', doneSub: 'Our team will contact you within one business day.' },
+  resortGuide: { title: 'The Origin resort guide', sub: 'How hotels and resorts plan, finance and open with Origin homes.', cta: 'Send me the guide', done: 'Guide on the way.', doneSub: 'Check your inbox for the Origin resort guide.' },
+  call: { title: 'Book a call with our team', sub: 'Leave your details and we’ll send you times to talk about your home.', cta: 'Book my call', phone: true, done: 'Thank you.', doneSub: 'We’ll email you times for your call within one business day.' },
+  calc: { title: 'Your full rental breakdown', sub: 'Revenue, cleaning, platform fees and running costs for the numbers you chose.', cta: 'Email me the breakdown', done: 'Breakdown on the way.', doneSub: 'Check your inbox for your full rental breakdown.' }
+};
+const INTERESTS = [
+  ['Reflecta ADU', 'A mirror guest house for my backyard'],
+  ['Reflecta Studio', 'A complete 28 m² home'],
+  ['Resort Home', 'Homes for a hotel or resort'],
+  ['Origin Villas', 'Multi-bedroom luxury, coming soon']
+];
+
+class Component extends DCLogic {
+  state = { modal: null, wStep: 1, interest: '', email: '', name: '', phone: '', gate: 'adu', gateSent: false, subscribed: false, done: {}, bar: false, barClosed: false, rate: 250, nights: 18 };
+  vidRef = React.createRef();
+  progressRef = React.createRef();
+  prep(el) {
+    const k = el.getAttribute('data-reveal');
+    if (k === 'up') { el.style.opacity = '0'; el.style.transform = 'translateY(28px)'; }
+    else if (k === 'grow') { el.style.transform = 'scaleX(0)'; el.style.transformOrigin = 'left center'; }
+    else if (k === 'zoom') { el.style.transform = 'scale(1.14)'; }
+    else if (k === 'draw' && el.getTotalLength) { const L = el.getTotalLength(); el.style.strokeDasharray = L; el.style.strokeDashoffset = L; }
+    const c = el.getAttribute('data-count') ? el : el.querySelector('[data-count]');
+    if (c) c.textContent = '0';
+  }
+  play(el) {
+    const d = +(el.getAttribute('data-delay') || 0), k = el.getAttribute('data-reveal'), ease = 'cubic-bezier(0.22, 1, 0.36, 1)';
+    setTimeout(() => {
+      if (k === 'up') { el.style.transition = 'opacity 0.9s ' + ease + ', transform 0.9s ' + ease; el.style.opacity = '1'; el.style.transform = 'none'; }
+      else if (k === 'grow') { el.style.transition = 'transform 1.4s ' + ease; el.style.transform = 'scaleX(1)'; }
+      else if (k === 'zoom') { el.style.transition = 'transform 2.4s ' + ease; el.style.transform = 'scale(1)'; }
+      else if (k === 'draw') { el.style.transition = 'stroke-dashoffset 1.6s ' + ease; el.style.strokeDashoffset = '0'; }
+      const c = el.getAttribute('data-count') ? el : el.querySelector('[data-count]');
+      if (c) this.count(c, +c.getAttribute('data-count'));
+    }, d);
+  }
+  count(node, to) {
+    const t0 = performance.now(), dur = 1400;
+    const step = now => { const p = Math.min(1, (now - t0) / dur), n = Math.round(to * (1 - Math.pow(1 - p, 3))); node.textContent = node.getAttribute('data-money') ? n.toLocaleString('en-US') : String(n); if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }
+  startReveals() {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !('IntersectionObserver' in window)) return;
+    const els = [...document.querySelectorAll('[data-reveal]')];
+    els.forEach(el => this.prep(el));
+    this.io = new IntersectionObserver(entries => entries.forEach(en => { if (!en.isIntersecting) return; this.io.unobserve(en.target); this.play(en.target); }), { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+    els.forEach(el => this.io.observe(el));
+  }
+
+  componentDidMount() {
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+    if (saved.subscribed) this.setState({ subscribed: true });
+    const v = this.vidRef.current; if (v) { v.muted = true; v.play && v.play().catch(() => {}); }
+    const snoozed = saved.closedAt && Date.now() - saved.closedAt < 7 * 864e5;
+    const delay = (this.props.popupDelay ?? 5) * 1000;
+    if (!saved.subscribed && !snoozed) this.timer = setTimeout(() => { if (!this.state.modal && !this.state.subscribed) this.setState({ modal: 'welcome', wStep: 1 }); }, delay);
+    this.onOut = e => {
+      if (!(this.props.exitIntent ?? true) || e.relatedTarget || e.clientY > 0) return;
+      if (this.state.modal || this.state.subscribed || this.exitShown) return;
+      this.exitShown = true; this.setState({ modal: 'exit' });
+    };
+    this.startReveals();
+    this.onScroll = () => {
+      const h = document.documentElement;
+      if (this.progressRef.current) this.progressRef.current.style.width = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight) * 100).toFixed(2) + '%';
+      const vid = this.vidRef.current; if (vid && h.scrollTop < window.innerHeight * 1.2) vid.style.transform = 'translateY(' + (h.scrollTop * 0.25).toFixed(1) + 'px) scale(1.04)';
+      const show = (this.props.stickyBar ?? true) && window.scrollY > window.innerHeight * 1.2 && !this.state.barClosed && !this.state.subscribed;
+      if (show !== this.state.bar) this.setState({ bar: show });
+    };
+    this.onKey = e => { if (e.key === 'Escape' && this.state.modal) this.close(); };
+    document.addEventListener('mouseout', this.onOut);
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    window.addEventListener('keydown', this.onKey);
+  }
+  componentWillUnmount() {
+    clearTimeout(this.timer);
+    if (this.io) this.io.disconnect();
+    document.removeEventListener('mouseout', this.onOut);
+    window.removeEventListener('scroll', this.onScroll);
+    window.removeEventListener('keydown', this.onKey);
+  }
+  persist(patch) {
+    let saved = {}; try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+    try { localStorage.setItem(KEY, JSON.stringify({ ...saved, ...patch })); } catch (e) {}
+  }
+  close = () => {
+    if (this.state.modal === 'welcome' && this.state.wStep < 3) this.persist({ closedAt: Date.now() });
+    this.setState({ modal: null });
+  };
+  subscribe(source, extra) {
+    const email = this.state.email.trim();
+    if (!/.+@.+\..+/.test(email)) return false;
+    sendLead({ source, email, name: this.state.name.trim(), phone: this.state.phone.trim(), interest: this.state.interest, ...extra });
+    this.persist({ subscribed: true });
+    this.setState(s => ({ subscribed: true, bar: false, done: { ...s.done, [source]: true } }));
+    return true;
+  }
+  openGate(gate) { this.setState({ modal: 'gate', gate, gateSent: false }); }
+
+  renderVals() {
+    const s = this.state;
+    const g = GATES[s.gate] || GATES.adu;
+    const form = fn => e => { e.preventDefault(); fn(); };
+    return {
+      vidRef: this.vidRef, progressRef: this.progressRef,
+      email: s.email, name: s.name, phone: s.phone,
+      setEmail: e => this.setState({ email: e.target.value }),
+      setName: e => this.setState({ name: e.target.value }),
+      setPhone: e => this.setState({ phone: e.target.value }),
+      openGuide: () => this.setState({ modal: 'welcome', wStep: s.done.welcome ? 3 : 1 }),
+      gateAdu: () => this.openGate('adu'), gateStudio: () => this.openGate('studio'),
+      gateResort: () => this.openGate('resort'), gateResortGuide: () => this.openGate('resortGuide'),
+      gateCall: () => this.openGate('call'), gateCalc: () => this.openGate('calc'),
+      close: this.close,
+      isWelcome: s.modal === 'welcome', isExit: s.modal === 'exit', isGate: s.modal === 'gate',
+      wStep1: s.wStep === 1, wStep2: s.wStep === 2, wStep3: s.wStep === 3,
+      dot2: s.wStep >= 2 ? '#ED6A11' : '#4a4542',
+      interestOpts: INTERESTS.map(([label, sub]) => ({ label, sub, pick: () => this.setState({ interest: label, wStep: 2 }) })),
+      interestLabel: s.interest || 'Free Origin home guide',
+      backWelcome: () => this.setState({ wStep: 1 }),
+      submitWelcome: form(() => { if (this.subscribe('welcome-popup')) this.setState({ wStep: 3 }); }),
+      firstName: (s.name.trim().split(' ')[0]) || 'friend',
+      exitOpen: !s.done.exit, exitDone: !!s.done.exit,
+      submitExit: form(() => this.subscribe('exit-popup')),
+      gateTitle: g.title, gateSub: g.sub, gateCta: g.cta, gatePhone: !!g.phone, gateDoneTitle: g.done, gateDoneSub: g.doneSub,
+      gateForm: !s.gateSent, gateDone: s.gateSent,
+      submitGate: form(() => { if (this.subscribe('gate-' + s.gate, s.gate === 'calc' ? { rate: s.rate, nights: s.nights } : {})) this.setState({ gateSent: true }); }),
+      villaOpen: !s.done.villas, villaDone: !!s.done.villas,
+      submitVilla: form(() => this.subscribe('villas', { interest: 'Origin Villas' })),
+      courseOpen: !s.done.course, courseDone: !!s.done.course,
+      submitCourse: form(() => this.subscribe('course')),
+      finalOpen: !s.done.final, finalDone: !!s.done.final,
+      submitFinal: form(() => this.subscribe('final')),
+      barVisible: s.bar && !s.modal,
+      submitBar: form(() => this.subscribe('sticky-bar')),
+      closeBar: () => this.setState({ bar: false, barClosed: true }),
+      lessons: [
+        { n: 1, t: 'Why a factory home costs up to 60% less', d: 'Where the money goes in a normal build, and what we cut out.' },
+        { n: 2, t: 'Land, zoning and permits', d: 'What to check before you buy land or add an ADU.' },
+        { n: 3, t: 'Delivery and installation', d: 'Foundations, utilities and what happens on the day it arrives.' },
+        { n: 4, t: 'Paying for your home', d: 'Deposits, payment stages and financing options.' },
+        { n: 5, t: 'Turning it into a rental', d: 'How owners price, list and manage a Reflecta.' }
+      ],
+      rate: s.rate, nights: s.nights, rateLabel: money(s.rate),
+      setRate: e => this.setState({ rate: +e.target.value }),
+      setNights: e => this.setState({ nights: +e.target.value }),
+      monthLabel: money(s.rate * s.nights), yearLabel: money(s.rate * s.nights * 12)
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/modernist-33bf3b7e-d316-4495-87a0-da7e78cc55cb/styles.css">
+<script src="_ds/modernist-33bf3b7e-d316-4495-87a0-da7e78cc55cb/_ds_bundle.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our story · Origin</title>
+<meta name="description" content="Why Jose founded Origin: after building 10 homes, he moved the building site into a factory. Home of Reflecta, delivered all over the world.">
+<link rel="canonical" href="https://originhomes.studio/story">
+<link rel="icon" href="logo/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #201e1d; font-family: 'Hanken Grotesk', 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: #ED6A11; } a:hover { color: #A54207; }
+  input::placeholder { color: #8c8683; }
+  @media (max-width: 860px) { [data-hide-sm] { display: none !important; } }
+  @keyframes oFade { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes oPop { from { opacity: 0; transform: translate(-50%, -46%) scale(0.96); } to { opacity: 1; transform: translate(-50%, -50%) scale(1); } }
+  @keyframes oZoom { from { transform: scale(1.12); } to { transform: scale(1); } }
+  @keyframes oSpin { to { transform: rotate(360deg); } }
+  @keyframes oSheet { from { transform: translateY(100%); } to { transform: translateY(0); } }
+  @media (max-width: 640px) {
+    [data-pop] { left: 0 !important; right: 0 !important; top: auto !important; bottom: 0 !important; width: 100% !important; max-height: 92vh !important; transform: none !important; animation: oSheet 0.5s cubic-bezier(0.22, 1, 0.36, 1) both !important; }
+    [data-pop-img] { min-height: 180px !important; }
+  }
+  @keyframes oCue { 0%, 100% { transform: translateY(0); opacity: 0.5; } 50% { transform: translateY(8px); opacity: 1; } }
+</style>
+</helmet>
+<div style="font-family: 'Hanken Grotesk', 'Helvetica Neue', Arial, sans-serif; color: #ffffff; background: #201e1d; overflow-x: clip;">
+
+  <div ref="{{ progressRef }}" style="position: fixed; top: 0; left: 0; height: 3px; width: 0; background: linear-gradient(90deg, #E85A0C, #F5B01A); z-index: 40;"></div>
+
+  <header style="position: fixed; top: 0; left: 0; right: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 14px clamp(16px, 4vw, 40px); background: linear-gradient(rgba(20,18,17,0.7), rgba(20,18,17,0));">
+    <a href="/" style="display: flex; align-items: center; gap: 10px; color: #ffffff; text-decoration: none;">
+      <img src="logo/mark-white.svg" alt="" style="width: 26px; height: 26px; display: block;">
+      <span style="font-weight: 700; font-size: 17px; letter-spacing: 0.16em;">ORIGIN</span>
+    </a>
+    <nav data-hide-sm="" style="display: flex; gap: 6px; font-size: 14px; font-weight: 500;">
+      <a href="/#adu" style="color: #ffffff; text-decoration: none; padding: 8px 14px; border-radius: 4px;" style-hover="background: rgba(255,255,255,0.14);">ADU</a>
+      <a href="/#studio" style="color: #ffffff; text-decoration: none; padding: 8px 14px; border-radius: 4px;" style-hover="background: rgba(255,255,255,0.14);">Studio</a>
+      <a href="/#resort" style="color: #ffffff; text-decoration: none; padding: 8px 14px; border-radius: 4px;" style-hover="background: rgba(255,255,255,0.14);">Resort Home</a>
+      <a href="/#why" style="color: #ffffff; text-decoration: none; padding: 8px 14px; border-radius: 4px;" style-hover="background: rgba(255,255,255,0.14);">Factory</a>
+      <a href="/story" style="color: #ffffff; text-decoration: none; padding: 8px 14px; border-radius: 4px; background: rgba(255,255,255,0.14);">Our story</a>
+    </nav>
+    <a href="/#adu" style="font-size: 14px; font-weight: 600; color: #ffffff; background: #ED6A11; border-radius: 4px; padding: 9px 18px; text-decoration: none; white-space: nowrap; flex-shrink: 0;" style-hover="background: #D45A08; color: #ffffff;">See the homes</a>
+  </header>
+
+  <section style="position: relative; min-height: 100vh; overflow: hidden; display: flex; align-items: flex-end;">
+    <img ref="{{ heroImgRef }}" src="https://cdn.reflecta.homes/reflecta/story-hero-2.jpg" alt="Jose with a Reflecta frame and its mirrored wall inside the Origin factory" style="position: absolute; inset: -6% 0 0 0; width: 100%; height: 106%; object-fit: cover; display: block; will-change: transform;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(rgba(20,18,17,0.35), rgba(20,18,17,0.55) 45%, rgba(20,18,17,0.94));"></div>
+    <div style="position: relative; padding: 0 clamp(20px, 5vw, 72px) clamp(64px, 11vh, 120px); display: flex; flex-direction: column; gap: 28px; width: 100%; box-sizing: border-box;">
+      <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11;">Our story</span>
+      <h1 style="margin: 0; font-size: clamp(42px, 7.2vw, 112px); font-weight: 700; line-height: 1; letter-spacing: -0.045em; display: flex; flex-wrap: wrap; column-gap: 0.24em; max-width: 1400px;">
+        <span data-reveal="up" data-delay="100">“I</span><span data-reveal="up" data-delay="160">built</span><span data-reveal="up" data-delay="220" style="color: #ED6A11;">10</span><span data-reveal="up" data-delay="280" style="color: #ED6A11;">homes</span><span data-reveal="up" data-delay="340">before</span><span data-reveal="up" data-delay="400">I</span><span data-reveal="up" data-delay="460">realized</span><span data-reveal="up" data-delay="520">the</span><span data-reveal="up" data-delay="580">entire</span><span data-reveal="up" data-delay="640">industry</span><span data-reveal="up" data-delay="700">was</span><span data-reveal="up" data-delay="760">broken.”</span>
+      </h1>
+      <div data-reveal="up" data-delay="900" style="display: flex; align-items: center; gap: 16px;"><span style="width: 48px; height: 2px; background: #ED6A11;"></span><span style="font-size: 18px; font-weight: 600; color: #e9e5e2;">Jose, Founder</span></div>
+    </div>
+    <div style="position: absolute; right: clamp(20px, 5vw, 72px); bottom: clamp(64px, 11vh, 120px); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #c9c4c1; display: flex; flex-direction: column; align-items: center; gap: 10px;" data-hide-sm=""><span>Scroll</span><span style="width: 2px; height: 36px; background: #ED6A11; animation: oCue 2s ease-in-out infinite;"></span></div>
+  </section>
+
+  <section style="background: #f3f2f2; color: #201e1d; padding: clamp(80px, 11vw, 160px) clamp(20px, 5vw, 72px);">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px clamp(40px, 6vw, 96px); align-items: start;">
+      <div style="display: flex; flex-direction: column; gap: 6px;">
+        <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11;">Chapter 01 · Ten homes</span>
+        <span data-reveal="up" data-delay="120" data-count="10" style="font-size: clamp(160px, 24vw, 340px); font-weight: 800; line-height: 0.82; letter-spacing: -0.07em; background: linear-gradient(160deg, #E85A0C, #EE7A11 45%, #F5B01A); -webkit-background-clip: text; background-clip: text; color: transparent;">10</span>
+        <span data-reveal="up" data-delay="200" style="font-size: 18px; color: #5f5a57;">homes, built the traditional way.</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 24px; font-size: clamp(19px, 1.7vw, 23px); line-height: 1.6; color: #3d3937; padding-top: clamp(0px, 3vw, 40px);">
+        <p data-reveal="up" style="margin: 0; text-wrap: pretty;">After building and exiting multiple companies over a decade, real estate seemed like the logical next move. I built 10 homes for my investment portfolio. Each one taught me something. Each one took longer and cost more than expected.</p>
+        <p data-reveal="up" data-delay="100" style="margin: 0; text-wrap: pretty;">But that was normal, right? You accept the delays. The contractor drama. The spiraling costs. The waste. That was just how things worked in construction.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #201e1d; padding: clamp(80px, 11vw, 160px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: clamp(48px, 6vw, 88px);">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px clamp(40px, 6vw, 96px);">
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+        <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11;">Chapter 02 · The contractors</span>
+        <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(38px, 5.2vw, 76px); font-weight: 700; line-height: 1; letter-spacing: -0.045em; text-wrap: balance;">You can’t build a dream on people you can’t rely on.</h2>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 22px; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.6; color: #c9c4c1;">
+        <p data-reveal="up" style="margin: 0; text-wrap: pretty;">Good contractors are hard to find. When you finally find one, you start counting on them, and that is when the calls go unanswered. Start dates slip. The crew that began the job is not the crew that finishes it. Every week, the price you agreed on moves a little further away.</p>
+        <p data-reveal="up" data-delay="100" style="margin: 0; text-wrap: pretty;">You can’t fully trust them, and you can’t rely on them. If you have ever built a home, you already know this feeling.</p>
+        <p data-reveal="up" data-delay="200" style="margin: 0; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.25; font-weight: 700; letter-spacing: -0.02em; color: #ffffff;">We have all had these issues.</p>
+      </div>
+    </div>
+
+    <div style="border-top: 2px solid #4a4542; padding-top: 32px; display: flex; flex-direction: column; gap: 28px;">
+      <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; align-items: baseline;"><span style="font-size: 22px; font-weight: 700;">Who stands between you and your home</span><span style="font-size: 15px; color: #8c8683;">Each hand-off adds a margin, a delay and someone else to chase.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #8c8683;">The traditional way</span>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px;">
+          <sc-for list="{{ chain }}" as="c" hint-placeholder-count="8">
+            <div data-reveal="up" data-delay="{{ c.delay }}" style="display: flex; align-items: center; gap: 10px;">
+              <span style="font-size: 16px; font-weight: 600; padding: 12px 16px; border: 2px solid {{ c.border }}; color: {{ c.color }}; white-space: nowrap;">{{ c.name }}</span>
+              <sc-if value="{{ c.arrow }}" hint-placeholder-val="{{ true }}"><span style="font-size: 12px; font-weight: 700; color: #ED6A11; white-space: nowrap;">+ margin →</span></sc-if>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ED6A11;">The Origin way</span>
+        <div data-reveal="up" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px;">
+          <span style="font-size: 16px; font-weight: 600; padding: 12px 16px; border: 2px solid #ffffff;">You</span>
+          <span style="font-size: 18px; color: #ED6A11;">→</span>
+          <span style="display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 700; padding: 12px 18px; background: #ED6A11;"><img src="logo/mark-white.svg" alt="" style="width: 20px; height: 20px; display: block;">Origin · one team, one factory</span>
+          <span style="font-size: 18px; color: #ED6A11;">→</span>
+          <span style="font-size: 16px; font-weight: 600; padding: 12px 16px; border: 2px solid #F5B01A; color: #F5B01A;">Your home</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #f3f2f2; color: #201e1d; padding: clamp(80px, 11vw, 160px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: 40px;">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 24px clamp(40px, 6vw, 96px); align-items: end;">
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+        <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11;">Chapter 03 · How it feels</span>
+        <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(38px, 5.2vw, 76px); font-weight: 700; line-height: 1; letter-spacing: -0.045em; text-wrap: balance;">Building a home should feel like the dream, the whole way through.</h2>
+      </div>
+      <p data-reveal="up" data-delay="200" style="margin: 0; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.6; color: #5f5a57; text-wrap: pretty;">It starts with a picture in your head. For most people, the excitement fades with every delay and every new invoice. We wanted the feeling on the day you move in to be better than the feeling on the day you started.</p>
+    </div>
+    <div style="border-top: 2px solid #201e1d; padding-top: 24px;">
+      <div style="display: flex; flex-wrap: wrap; gap: 12px 32px; font-size: 15px; font-weight: 600; margin-bottom: 12px;">
+        <span style="display: flex; align-items: center; gap: 10px;"><span style="width: 28px; height: 3px; background: #201e1d;"></span>The traditional way</span>
+        <span style="display: flex; align-items: center; gap: 10px;"><span style="width: 28px; height: 4px; background: #ED6A11;"></span>The Origin way</span>
+      </div>
+      <svg viewBox="0 0 1000 400" width="100%" style="display: block; overflow: visible;" aria-label="How building a home feels, stage by stage">
+        <text x="0" y="40" font-size="13" fill="#8c8683" font-family="Hanken Grotesk, sans-serif" letter-spacing="1.5">EXCITED</text>
+        <text x="0" y="340" font-size="13" fill="#8c8683" font-family="Hanken Grotesk, sans-serif" letter-spacing="1.5">EXHAUSTED</text>
+        <line x1="90" y1="360" x2="1000" y2="360" stroke="#201e1d" stroke-width="2"></line>
+        <path data-reveal="draw" d="M100 70 L250 95 L400 140 L550 200 L700 290 L850 330 L990 250" fill="none" stroke="#201e1d" stroke-width="3" stroke-linejoin="round"></path>
+        <path data-reveal="draw" data-delay="500" d="M100 70 L250 66 L400 60 L550 52 L700 44 L850 36 L990 22" fill="none" stroke="#ED6A11" stroke-width="5" stroke-linejoin="round"></path>
+        <circle data-reveal="up" data-delay="1400" cx="990" cy="22" r="8" fill="#ED6A11"></circle>
+        <circle data-reveal="up" data-delay="1000" cx="850" cy="330" r="6" fill="#201e1d"></circle>
+        <text x="100.0" y="390" font-size="15" font-weight="600" fill="#201e1d" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">Dream</text>
+        <text x="248.3" y="390" font-size="15" font-weight="600" fill="#201e1d" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">Plans</text>
+        <text x="396.6" y="390" font-size="15" font-weight="600" fill="#201e1d" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">Quote</text>
+        <text x="544.9" y="390" font-size="15" font-weight="600" fill="#201e1d" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">Build</text>
+        <text x="693.2" y="390" font-size="15" font-weight="600" fill="#201e1d" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">Delays</text>
+        <text x="841.5" y="390" font-size="15" font-weight="600" fill="#201e1d" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">Overruns</text>
+        <text x="989.8" y="390" font-size="15" font-weight="600" fill="#201e1d" text-anchor="end" font-family="Hanken Grotesk, sans-serif">Move in</text>
+      </svg>
+      <p style="margin: 8px 0 0; font-size: 14px; color: #8c8683;">An illustration of how the process feels, not measured data.</p>
+    </div>
+  </section>
+
+  <section style="position: relative; overflow: hidden; background: #141211; padding: clamp(80px, 11vw, 160px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: clamp(36px, 5vw, 64px);">
+    <div style="position: absolute; left: 50%; bottom: -20%; width: 160%; height: 100%; transform: translateX(-50%); background: radial-gradient(ellipse at 70% 100%, rgba(236,48,19,0.22), rgba(238,122,17,0.12) 35%, rgba(238,122,17,0) 65%); pointer-events: none;"></div>
+    <div aria-hidden="true" style="position: absolute; right: -2vw; top: clamp(40px, 6vw, 90px); font-size: clamp(120px, 24vw, 380px); font-weight: 800; letter-spacing: -0.07em; line-height: 0.8; color: transparent; -webkit-text-stroke: 2px rgba(238,122,17,0.22); pointer-events: none; white-space: nowrap;">+2,201%</div>
+    <div style="position: relative; display: flex; flex-direction: column; gap: 20px; max-width: 1100px;">
+      <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11;">The cost of a home</span>
+      <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(40px, 6.4vw, 104px); font-weight: 700; line-height: 0.96; letter-spacing: -0.05em; text-wrap: balance;">A new home costs <span style="background: linear-gradient(160deg, #E85A0C, #EE7A11 45%, #F5B01A); -webkit-background-clip: text; background-clip: text; color: transparent;"><span data-count="23">23</span>×</span> what it did in 1963.</h2>
+      <p data-reveal="up" data-delay="200" style="margin: 0; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.55; color: #c9c4c1; max-width: 640px; text-wrap: pretty;">From $18,050 to $415,400. The way homes are built barely changed. The price never stopped climbing.</p>
+    </div>
+    <div style="position: relative; border-top: 2px solid #3a3735; padding-top: 24px;">
+      <svg viewBox="0 0 1000 590" width="100%" style="display: block; overflow: visible;" aria-label="Median sales price of new US homes, 1963 to 2025">
+        <defs>
+          <linearGradient id="ocLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5B01A"></stop><stop offset="0.55" stop-color="#EE7A11"></stop><stop offset="1" stop-color="#EC3013"></stop></linearGradient>
+          <linearGradient id="ocFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EC3013" stop-opacity="0.5"></stop><stop offset="0.5" stop-color="#EE7A11" stop-opacity="0.18"></stop><stop offset="1" stop-color="#EE7A11" stop-opacity="0"></stop></linearGradient>
+          <filter id="ocGlow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"></feGaussianBlur></filter>
+        </defs>
+        <line x1="80" y1="426.4" x2="1000" y2="426.4" stroke="#2e2b29" stroke-width="1"></line><text x="0" y="431.4" font-size="15" fill="#8c8683" font-family="Hanken Grotesk, sans-serif">$100K</text><line x1="80" y1="312.7" x2="1000" y2="312.7" stroke="#2e2b29" stroke-width="1"></line><text x="0" y="317.7" font-size="15" fill="#8c8683" font-family="Hanken Grotesk, sans-serif">$200K</text><line x1="80" y1="199.1" x2="1000" y2="199.1" stroke="#2e2b29" stroke-width="1"></line><text x="0" y="204.1" font-size="15" fill="#8c8683" font-family="Hanken Grotesk, sans-serif">$300K</text><line x1="80" y1="85.5" x2="1000" y2="85.5" stroke="#2e2b29" stroke-width="1"></line><text x="0" y="90.5" font-size="15" fill="#8c8683" font-family="Hanken Grotesk, sans-serif">$400K</text>
+        <line x1="80" y1="540" x2="1000" y2="540" stroke="#c9c4c1" stroke-width="2"></line>
+        <text x="182.7" y="572" font-size="15" font-weight="600" fill="#c9c4c1" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">1970</text><text x="329.5" y="572" font-size="15" font-weight="600" fill="#c9c4c1" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">1980</text><text x="476.3" y="572" font-size="15" font-weight="600" fill="#c9c4c1" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">1990</text><text x="623.1" y="572" font-size="15" font-weight="600" fill="#c9c4c1" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">2000</text><text x="769.8" y="572" font-size="15" font-weight="600" fill="#c9c4c1" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">2010</text><text x="916.6" y="572" font-size="15" font-weight="600" fill="#c9c4c1" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">2020</text>
+        <path data-reveal="up" data-delay="1200" d="M80.0 519.5 L94.7 518.5 L109.4 517.1 L124.0 515.6 L138.7 514.1 L153.4 511.8 L168.1 510.9 L182.7 513.3 L197.4 511.3 L212.1 508.7 L226.8 503.0 L241.5 499.0 L256.1 495.4 L270.8 489.7 L285.5 484.4 L300.2 476.5 L314.8 468.7 L329.5 466.4 L344.2 461.6 L358.9 461.3 L373.5 454.3 L388.2 449.1 L402.9 444.2 L417.6 435.4 L432.3 421.0 L446.9 412.5 L461.6 403.2 L476.3 401.0 L491.0 403.7 L505.6 402.1 L520.3 396.3 L535.0 391.8 L549.7 388.3 L564.4 380.6 L579.0 375.2 L593.7 367.4 L608.4 358.0 L623.1 349.6 L637.7 343.3 L652.4 328.6 L667.1 321.7 L681.8 292.1 L696.5 271.2 L711.1 263.0 L725.8 261.6 L740.5 279.1 L755.2 294.9 L769.8 286.9 L784.5 284.4 L799.2 262.3 L813.9 237.5 L828.5 215.3 L843.2 205.7 L857.9 193.3 L872.6 173.6 L887.3 170.4 L901.9 176.1 L916.6 167.1 L931.3 104.8 L946.0 48.0 L960.6 55.3 L975.3 63.9 L990.0 68.0 L990.0 540 L80 540 Z" fill="url(#ocFill)"></path>
+        <path data-reveal="draw" data-delay="200" d="M80.0 519.5 L94.7 518.5 L109.4 517.1 L124.0 515.6 L138.7 514.1 L153.4 511.8 L168.1 510.9 L182.7 513.3 L197.4 511.3 L212.1 508.7 L226.8 503.0 L241.5 499.0 L256.1 495.4 L270.8 489.7 L285.5 484.4 L300.2 476.5 L314.8 468.7 L329.5 466.4 L344.2 461.6 L358.9 461.3 L373.5 454.3 L388.2 449.1 L402.9 444.2 L417.6 435.4 L432.3 421.0 L446.9 412.5 L461.6 403.2 L476.3 401.0 L491.0 403.7 L505.6 402.1 L520.3 396.3 L535.0 391.8 L549.7 388.3 L564.4 380.6 L579.0 375.2 L593.7 367.4 L608.4 358.0 L623.1 349.6 L637.7 343.3 L652.4 328.6 L667.1 321.7 L681.8 292.1 L696.5 271.2 L711.1 263.0 L725.8 261.6 L740.5 279.1 L755.2 294.9 L769.8 286.9 L784.5 284.4 L799.2 262.3 L813.9 237.5 L828.5 215.3 L843.2 205.7 L857.9 193.3 L872.6 173.6 L887.3 170.4 L901.9 176.1 L916.6 167.1 L931.3 104.8 L946.0 48.0 L960.6 55.3 L975.3 63.9 L990.0 68.0" fill="none" stroke="url(#ocLine)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" filter="url(#ocGlow)" opacity="0.55"></path>
+        <path data-reveal="draw" data-delay="200" d="M80.0 519.5 L94.7 518.5 L109.4 517.1 L124.0 515.6 L138.7 514.1 L153.4 511.8 L168.1 510.9 L182.7 513.3 L197.4 511.3 L212.1 508.7 L226.8 503.0 L241.5 499.0 L256.1 495.4 L270.8 489.7 L285.5 484.4 L300.2 476.5 L314.8 468.7 L329.5 466.4 L344.2 461.6 L358.9 461.3 L373.5 454.3 L388.2 449.1 L402.9 444.2 L417.6 435.4 L432.3 421.0 L446.9 412.5 L461.6 403.2 L476.3 401.0 L491.0 403.7 L505.6 402.1 L520.3 396.3 L535.0 391.8 L549.7 388.3 L564.4 380.6 L579.0 375.2 L593.7 367.4 L608.4 358.0 L623.1 349.6 L637.7 343.3 L652.4 328.6 L667.1 321.7 L681.8 292.1 L696.5 271.2 L711.1 263.0 L725.8 261.6 L740.5 279.1 L755.2 294.9 L769.8 286.9 L784.5 284.4 L799.2 262.3 L813.9 237.5 L828.5 215.3 L843.2 205.7 L857.9 193.3 L872.6 173.6 L887.3 170.4 L901.9 176.1 L916.6 167.1 L931.3 104.8 L946.0 48.0 L960.6 55.3 L975.3 63.9 L990.0 68.0" fill="none" stroke="url(#ocLine)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></path>
+        <line data-reveal="up" data-delay="600" x1="80.0" y1="519.5" x2="80.0" y2="540" stroke="#ED6A11" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.6"></line><circle data-reveal="up" data-delay="600" cx="80.0" cy="519.5" r="7" fill="#ED6A11"></circle><text data-reveal="up" data-delay="600" x="80.0" y="497.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Hanken Grotesk, sans-serif">$18,050</text><text data-reveal="up" data-delay="600" x="80.0" y="473.5" font-size="14" font-weight="600" fill="#ED6A11" letter-spacing="1.5" text-anchor="start" font-family="Hanken Grotesk, sans-serif">1963</text><line data-reveal="up" data-delay="950" x1="329.5" y1="466.4" x2="329.5" y2="540" stroke="#ED6A11" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.6"></line><circle data-reveal="up" data-delay="950" cx="329.5" cy="466.4" r="7" fill="#ED6A11"></circle><text data-reveal="up" data-delay="950" x="329.5" y="444.4" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">$64,750</text><text data-reveal="up" data-delay="950" x="329.5" y="420.4" font-size="14" font-weight="600" fill="#ED6A11" letter-spacing="1.5" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">1980</text><line data-reveal="up" data-delay="1300" x1="623.1" y1="349.6" x2="623.1" y2="540" stroke="#ED6A11" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.6"></line><circle data-reveal="up" data-delay="1300" cx="623.1" cy="349.6" r="7" fill="#ED6A11"></circle><text data-reveal="up" data-delay="1300" x="623.1" y="327.6" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">$167,550</text><text data-reveal="up" data-delay="1300" x="623.1" y="303.6" font-size="14" font-weight="600" fill="#ED6A11" letter-spacing="1.5" text-anchor="middle" font-family="Hanken Grotesk, sans-serif">2000</text><line data-reveal="up" data-delay="1650" x1="946.0" y1="48.0" x2="946.0" y2="540" stroke="#ED6A11" stroke-width="1.5" stroke-dasharray="3 5" opacity="0.6"></line><circle data-reveal="up" data-delay="1650" cx="946.0" cy="48.0" r="11" fill="#F5B01A"></circle><text data-reveal="up" data-delay="1650" x="930.0" y="26.0" font-size="22" font-weight="700" fill="#ffffff" text-anchor="end" font-family="Hanken Grotesk, sans-serif">$432,950</text><text data-reveal="up" data-delay="1650" x="930.0" y="2.0" font-size="14" font-weight="600" fill="#ED6A11" letter-spacing="1.5" text-anchor="end" font-family="Hanken Grotesk, sans-serif">2022</text>
+      </svg>
+    </div>
+    <div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); border-top: 2px solid #3a3735;">
+      <div data-reveal="up" style="padding: 24px 24px 0 0; display: flex; flex-direction: column; gap: 6px;"><span style="font-size: clamp(36px, 4vw, 56px); font-weight: 800; letter-spacing: -0.04em; line-height: 1;">$<span data-count="415400" data-money="1">415,400</span></span><span style="font-size: 16px; color: #c9c4c1;">median new US home, 2025</span></div>
+      <div data-reveal="up" data-delay="100" style="padding: 24px 24px 0 0; display: flex; flex-direction: column; gap: 6px;"><span style="font-size: clamp(36px, 4vw, 56px); font-weight: 800; letter-spacing: -0.04em; line-height: 1; color: #ED6A11;">+2,201%</span><span style="font-size: 16px; color: #c9c4c1;">since 1963</span></div>
+      <div data-reveal="up" data-delay="200" style="padding: 24px 0 0 0; display: flex; flex-direction: column; gap: 6px;"><span style="font-size: clamp(36px, 4vw, 56px); font-weight: 800; letter-spacing: -0.04em; line-height: 1; color: #F5B01A;">5.2%</span><span style="font-size: 16px; color: #c9c4c1;">average rise, every year, for 62 years</span></div>
+    </div>
+    <p style="position: relative; margin: 0; font-size: 14px; line-height: 1.5; color: #8c8683; max-width: 900px;">Median sales price of new houses sold in the United States, annual average. Source: U.S. Census Bureau and HUD, New Residential Sales (FRED series MSPUS). Dollars of each year, not adjusted for inflation.</p>
+  </section>
+
+  <section style="background: #201e1d; padding: clamp(80px, 11vw, 160px) clamp(20px, 5vw, 72px);">
+    <h2 data-reveal="up" style="margin: 0; font-size: clamp(44px, 7.6vw, 120px); font-weight: 700; line-height: 0.96; letter-spacing: -0.05em; text-wrap: balance; max-width: 1500px;">It wasn’t normal. It was a <span style="color: #ED6A11;">broken process</span>.</h2>
+    <div style="margin-top: clamp(48px, 6vw, 80px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); border-top: 2px solid #4a4542;">
+      <div data-reveal="up" style="padding: 28px 28px 0 0; display: flex; flex-direction: column; gap: 10px;"><span style="font-size: 15px; font-weight: 700; color: #ED6A11;">01</span><span style="font-size: 24px; font-weight: 700;">Contractors</span><span style="font-size: 17px; line-height: 1.5; color: #c9c4c1;">Hard to find, harder to rely on.</span></div>
+      <div data-reveal="up" data-delay="100" style="padding: 28px 28px 0 0; display: flex; flex-direction: column; gap: 10px;"><span style="font-size: 15px; font-weight: 700; color: #ED6A11;">02</span><span style="font-size: 24px; font-weight: 700;">Middlemen</span><span style="font-size: 17px; line-height: 1.5; color: #c9c4c1;">Every hand-off adds a margin to your bill.</span></div>
+      <div data-reveal="up" data-delay="200" style="padding: 28px 28px 0 0; display: flex; flex-direction: column; gap: 10px;"><span style="font-size: 15px; font-weight: 700; color: #ED6A11;">03</span><span style="font-size: 24px; font-weight: 700;">Weather</span><span style="font-size: 17px; line-height: 1.5; color: #c9c4c1;">Rain and heat stop an open site for weeks.</span></div>
+      <div data-reveal="up" data-delay="300" style="padding: 28px 0 0 0; display: flex; flex-direction: column; gap: 10px;"><span style="font-size: 15px; font-weight: 700; color: #ED6A11;">04</span><span style="font-size: 24px; font-weight: 700;">Waste</span><span style="font-size: 17px; line-height: 1.5; color: #c9c4c1;">Offcuts and rework end up on your bill.</span></div>
+    </div>
+  </section>
+
+  <section style="background: #f3f2f2; color: #201e1d; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));">
+    <div style="position: relative; min-height: 70vh; overflow: hidden;">
+      <img src="web/factory-2.jpg" alt="Reflecta panels being built inside the Origin factory" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;">
+    </div>
+    <div style="padding: clamp(48px, 7vw, 112px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; justify-content: center; gap: 26px;">
+      <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11;">Chapter 04 · The idea</span>
+      <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(36px, 4.6vw, 64px); font-weight: 700; line-height: 1; letter-spacing: -0.045em; text-wrap: balance;">So we moved the building site into a factory.</h2>
+      <p data-reveal="up" data-delay="200" style="margin: 0; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.6; color: #3d3937; max-width: 560px; text-wrap: pretty;">Cars and phones stopped being built by hand on the spot a long time ago. Homes never did. We design, engineer and build every home under one roof, with one team you can reach, then ship it finished to your land.</p>
+      <div style="display: flex; flex-direction: column; gap: 16px; max-width: 560px; border-top: 2px solid #201e1d; padding-top: 22px;">
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="display: flex; justify-content: space-between; font-size: 15px; font-weight: 600;"><span>Site-built home</span><span>100%</span></div>
+          <div style="height: 22px; background: #e4e0de;"><div data-reveal="grow" style="height: 100%; width: 100%; background: #201e1d;"></div></div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="display: flex; justify-content: space-between; font-size: 15px; font-weight: 600;"><span>Origin</span><span style="color: #ED6A11;">40%</span></div>
+          <div style="height: 22px; background: #e4e0de;"><div data-reveal="grow" data-delay="300" style="height: 100%; width: 40%; background: linear-gradient(90deg, #E85A0C, #F5B01A);"></div></div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 8px;">
+          <div style="display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(44px, 5vw, 68px); font-weight: 800; letter-spacing: -0.05em; line-height: 1; color: #ED6A11;"><span data-count="60">60</span>%</span><span style="font-size: 16px; color: #5f5a57;">less than a site-built home</span></div>
+          <div style="display: flex; flex-direction: column; gap: 4px; border-left: 2px solid #201e1d; padding-left: 20px;"><span data-count="90" style="font-size: clamp(44px, 5vw, 68px); font-weight: 800; letter-spacing: -0.05em; line-height: 1; color: #ED6A11;">90</span><span style="font-size: 16px; color: #5f5a57;">days to build</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="position: relative; background: #201e1d; padding: clamp(80px, 11vw, 160px) clamp(20px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 48px clamp(40px, 6vw, 96px); align-items: center; overflow: hidden;">
+    <div style="display: flex; flex-direction: column; gap: 24px; position: relative;">
+      <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11;">Chapter 05 · The name</span>
+      <div data-reveal="up" data-delay="100" style="font-size: clamp(56px, 7vw, 104px); font-weight: 300; letter-spacing: -0.04em; line-height: 1;">or·i·gin</div>
+      <span data-reveal="up" data-delay="150" style="font-size: 18px; color: #F5B01A; font-weight: 600;">noun · the point where something begins</span>
+      <p data-reveal="up" data-delay="200" style="margin: 0; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.6; color: #c9c4c1; max-width: 560px; text-wrap: pretty;">Before walls, home was the open land and the sky above it. Our homes open the walls again, so you wake with the horizon in full view. That feeling of going back to where it all began is what we build for.</p>
+      <p data-reveal="up" data-delay="260" style="margin: 0; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.6; color: #c9c4c1; max-width: 560px; text-wrap: pretty;">The mark is a sun with sixteen rays around an empty centre. The centre is the origin. Every ray is a direction you can take from it.</p>
+    </div>
+    <div style="position: relative; display: flex; justify-content: center; padding: 24px 0;">
+      <div style="position: absolute; inset: -10%; background: radial-gradient(circle, rgba(238,122,17,0.22), rgba(238,122,17,0) 62%);"></div>
+      <svg ref="{{ sunRef }}" viewBox="0 0 100 100" style="width: min(100%, 440px); height: auto; display: block; position: relative; overflow: visible;" aria-label="The Origin sun mark">
+        <defs><linearGradient id="osGrad" gradientUnits="userSpaceOnUse" x1="35" y1="0" x2="65" y2="100"><stop offset="0" stop-color="#E85A0C"></stop><stop offset="0.45" stop-color="#EE7A11"></stop><stop offset="1" stop-color="#F5B01A"></stop></linearGradient></defs>
+        <sc-for list="{{ rays }}" as="r" hint-placeholder-count="16">
+          <line data-reveal="draw" data-delay="{{ r.delay }}" x1="{{ r.x1 }}" y1="{{ r.y1 }}" x2="{{ r.x2 }}" y2="{{ r.y2 }}" stroke="url(#osGrad)" stroke-width="5.2"></line>
+        </sc-for>
+      </svg>
+    </div>
+  </section>
+
+  <section ref="{{ mirrorSecRef }}" style="position: relative; height: 320vh; background: #141211;">
+    <div style="position: sticky; top: 0; height: 100vh; overflow: hidden;">
+      <div ref="{{ mirrorIntroRef }}" style="position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: clamp(88px, 12vh, 128px) clamp(20px, 5vw, 72px) clamp(40px, 7vh, 72px); box-sizing: border-box; pointer-events: none;">
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11;">Reflecta</span>
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap;">
+          <span style="font-size: clamp(40px, 6vw, 96px); font-weight: 700; letter-spacing: -0.05em; line-height: 0.95; max-width: 9ch;">Look closer.</span>
+          <span style="font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: #8c8683;">Keep scrolling</span>
+        </div>
+      </div>
+      <div ref="{{ mirrorClipRef }}" style="position: absolute; inset: 0; clip-path: inset(14% 44% 14% 44%); will-change: clip-path;">
+        <img ref="{{ mirrorImgRef }}" src="web/cube.jpg" alt="A mirrored Reflecta home on a timber deck, reflecting the sky and trees" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; display: block; transform: scale(1.3); will-change: transform;">
+        <div ref="{{ mirrorShadeRef }}" style="position: absolute; inset: 0; background: linear-gradient(rgba(20,18,17,0.5), rgba(20,18,17,0) 28%, rgba(20,18,17,0.35) 50%, rgba(20,18,17,0.92) 82%); opacity: 0;"></div>
+      </div>
+      <div ref="{{ mirrorTextRef }}" style="position: absolute; left: 0; right: 0; bottom: 0; padding: 0 clamp(20px, 5vw, 72px) clamp(36px, 6vh, 64px); display: flex; flex-direction: column; gap: 8px; opacity: 0; transform: translateY(40px);">
+        <h2 style="margin: 0; font-size: clamp(40px, 7vw, 112px); font-weight: 700; line-height: 0.95; letter-spacing: -0.05em; max-width: 14ch; text-wrap: balance; text-shadow: 0 2px 30px rgba(20,18,17,0.5);">It disappears into the land.</h2>
+        
+        <div style="display: flex; flex-wrap: wrap; gap: 0; margin-top: 18px; border-top: 2px solid rgba(255,255,255,0.6); max-width: 760px;">
+          <div style="padding: 14px 32px 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(24px, 2.4vw, 32px); font-weight: 700; letter-spacing: -0.02em;">4 sides</span><span style="font-size: 14px; color: #e9e5e2;">of mirrored glass</span></div>
+          <div style="padding: 14px 32px 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(24px, 2.4vw, 32px); font-weight: 700; letter-spacing: -0.02em;">Private</span><span style="font-size: 14px; color: #e9e5e2;">they see the land, you see out</span></div>
+          <div style="padding: 14px 0 0 0; display: flex; flex-direction: column; gap: 4px;"><span style="font-size: clamp(24px, 2.4vw, 32px); font-weight: 700; letter-spacing: -0.02em; color: #ED6A11;">From $55,000</span><span style="font-size: 14px; color: #e9e5e2;">Reflecta Studio</span></div>
+        </div>
+      </div>
+      <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255,255,255,0.12);"><div ref="{{ mirrorBarRef }}" style="height: 100%; width: 0; background: linear-gradient(90deg, #E85A0C, #F5B01A);"></div></div>
+    </div>
+  </section>
+
+  <section style="position: relative; min-height: 90vh; overflow: hidden; display: flex; align-items: flex-end;">
+    <img src="web/desert.jpg" alt="A Reflecta home in the desert" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;">
+    <div style="position: absolute; inset: 0; background: linear-gradient(rgba(20,18,17,0) 30%, rgba(20,18,17,0.88));"></div>
+    <div style="position: relative; padding: 0 clamp(20px, 5vw, 72px) clamp(56px, 9vh, 104px); display: flex; flex-direction: column; gap: 20px; width: 100%; box-sizing: border-box;">
+      <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11;">Chapter 06 · Today</span>
+      <h2 data-reveal="up" data-delay="100" style="margin: 0; font-size: clamp(38px, 5.6vw, 84px); font-weight: 700; line-height: 1; letter-spacing: -0.045em; text-wrap: balance; max-width: 1100px;">Reflecta homes now stand all over the world.</h2>
+      <div data-reveal="up" data-delay="200" style="display: flex; flex-wrap: wrap; gap: 10px;">
+        <span style="font-size: 15px; font-weight: 600; padding: 9px 14px; border: 2px solid rgba(255,255,255,0.7);">Above the ocean</span>
+        <span style="font-size: 15px; font-weight: 600; padding: 9px 14px; border: 2px solid rgba(255,255,255,0.7);">On the beach</span>
+        <span style="font-size: 15px; font-weight: 600; padding: 9px 14px; border: 2px solid rgba(255,255,255,0.7);">In open fields</span>
+        <span style="font-size: 15px; font-weight: 600; padding: 9px 14px; border: 2px solid rgba(255,255,255,0.7);">In the desert</span>
+      </div>
+      <p data-reveal="up" data-delay="260" style="margin: 0; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: #e9e5e2; max-width: 720px; text-wrap: pretty;">Reflecta was our first collection. It will not be the last.</p>
+    </div>
+  </section>
+
+  <section style="background: #f3f2f2; color: #201e1d; padding: clamp(80px, 11vw, 160px) clamp(20px, 5vw, 72px);">
+    <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11;">What we promise you</span>
+    <h2 data-reveal="up" data-delay="100" style="margin: 20px 0 0; font-size: clamp(36px, 4.6vw, 64px); font-weight: 700; line-height: 1; letter-spacing: -0.045em; text-wrap: balance; max-width: 1100px;">Everything we wished we had on those first 10 homes.</h2>
+    <div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); border-top: 2px solid #201e1d;">
+      <div data-reveal="up" style="padding: 28px 28px 0 0; display: flex; flex-direction: column; gap: 12px;"><span style="font-size: 15px; font-weight: 700; color: #ED6A11;">01</span><span style="font-size: 26px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15;">One price, agreed up front</span><span style="font-size: 17px; line-height: 1.55; color: #5f5a57;">The price on your drawings is the price you pay for the home.</span></div>
+      <div data-reveal="up" data-delay="100" style="padding: 28px 28px 0 0; display: flex; flex-direction: column; gap: 12px;"><span style="font-size: 15px; font-weight: 700; color: #ED6A11;">02</span><span style="font-size: 26px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15;">One team you can reach</span><span style="font-size: 17px; line-height: 1.55; color: #5f5a57;">Our architects, engineers and factory answer to you, start to finish.</span></div>
+      <div data-reveal="up" data-delay="200" style="padding: 28px 0 0 0; display: flex; flex-direction: column; gap: 12px;"><span style="font-size: 15px; font-weight: 700; color: #ED6A11;">03</span><span style="font-size: 26px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15;">Delivered complete</span><span style="font-size: 17px; line-height: 1.55; color: #5f5a57;">It arrives finished and ready to live in or rent, wherever your land is.</span></div>
+    </div>
+  </section>
+
+  <section style="position: relative; overflow: hidden; background: #ED6A11; padding: clamp(72px, 10vw, 140px) clamp(20px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px clamp(40px, 6vw, 96px); align-items: end;">
+    <img src="logo/mark-white.svg" alt="" style="position: absolute; right: -8%; top: -30%; width: min(70vw, 760px); opacity: 0.12; pointer-events: none;">
+    <div style="display: flex; flex-direction: column; gap: 18px; position: relative;">
+      <h2 style="margin: 0; font-size: clamp(44px, 6.4vw, 96px); font-weight: 700; line-height: 0.96; letter-spacing: -0.05em; text-wrap: balance;">Go back to where it all began.</h2>
+      <p style="margin: 0; font-size: 20px; line-height: 1.5; color: #ffffff; max-width: 480px;">Get the free Origin home guide: models, prices and the real cost from idea to keys.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 14px; max-width: 480px; position: relative;">
+      <sc-if value="{{ open }}" hint-placeholder-val="{{ true }}">
+        <form onSubmit="{{ submit }}" style="display: flex; flex-direction: column; gap: 12px; margin: 0;">
+          <input type="email" required="" placeholder="you@email.com" value="{{ email }}" onChange="{{ setEmail }}" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 18px; padding: 16px 18px; border: 0; border-radius: 4px; background: #ffffff; color: #201e1d;">
+          <button type="submit" style="font: inherit; font-size: 16px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #201e1d; border: 0; border-radius: 4px; padding: 17px 20px; cursor: pointer;" style-hover="background: #3a3735;">Send me the guide</button>
+        </form>
+      </sc-if>
+      <sc-if value="{{ done }}" hint-placeholder-val="{{ false }}"><span style="font-size: 20px; font-weight: 700; color: #ffffff;">You’re in. Your guide is on its way.</span></sc-if>
+      <a href="/#adu" style="font-size: 16px; font-weight: 600; color: #ffffff; text-decoration: underline; text-underline-offset: 4px;" style-hover="color: #201e1d;">Or see the homes</a>
+    </div>
+  </section>
+
+  <footer style="background: #201e1d; color: #f3f2f2; border-top: 1px solid #3a3735;">
+    <div style="padding: clamp(48px, 6vw, 64px) clamp(20px, 3vw, 44px) clamp(40px, 5vw, 56px); display: flex; flex-wrap: wrap; gap: 48px clamp(32px, 4vw, 64px);">
+      <div style="flex: 1.4 1 260px; display: flex; flex-direction: column; gap: 24px; min-width: 0; max-width: 600px;">
+        <div style="display: flex; align-items: center; gap: 14px;"><img src="logo/mark-gradient.svg" alt="" style="width: 40px; height: 40px; display: block;"><span style="font-size: 30px; font-weight: 600; letter-spacing: 0.16em; color: #ffffff;">ORIGIN</span></div>
+        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #c9c4c1; max-width: 34ch;">Homes that bring you back to the land you came from. Home of Reflecta, our collection of mirror homes. Built in our factory, delivered anywhere on Earth.</p>
+      </div>
+      <div style="flex: 1 1 140px; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; min-width: 0;"><div style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #a8a3a0;">Homes</div><a href="/#adu" style="color: #f3f2f2; text-decoration: none; font-size: 17px; line-height: 1.3;" style-hover="color: #ED6A11;">Reflecta ADU</a><a href="/#studio" style="color: #f3f2f2; text-decoration: none; font-size: 17px; line-height: 1.3;" style-hover="color: #ED6A11;">Reflecta Studio</a><a href="/#resort" style="color: #f3f2f2; text-decoration: none; font-size: 17px; line-height: 1.3;" style-hover="color: #ED6A11;">Resort Home</a><a href="/#villas" style="color: #f3f2f2; text-decoration: none; font-size: 17px; line-height: 1.3;" style-hover="color: #ED6A11;">Origin Villas</a></div>
+      <div style="flex: 1 1 140px; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; min-width: 0;"><div style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #a8a3a0;">Origin</div><a href="/story" style="color: #f3f2f2; text-decoration: none; font-size: 17px; line-height: 1.3;" style-hover="color: #ED6A11;">Our story</a><a href="/#why" style="color: #f3f2f2; text-decoration: none; font-size: 17px; line-height: 1.3;" style-hover="color: #ED6A11;">Our factory</a><a href="/#learn" style="color: #f3f2f2; text-decoration: none; font-size: 17px; line-height: 1.3;" style-hover="color: #ED6A11;">Free course</a></div>
+    </div>
+    <div style="padding: 24px clamp(20px, 3vw, 44px) 40px; border-top: 1px solid #3a3735; font-size: 15px; color: #8c8683;">© 2026 Origin. All rights reserved.</div>
+  </footer>
+
+  <sc-if value="{{ popOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closePop }}" style="position: fixed; inset: 0; z-index: 60; background: rgba(20,18,17,0.72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: oFade 0.4s ease both;"></div>
+    <div role="dialog" aria-modal="true" aria-labelledby="pop-title" data-pop="" style="position: fixed; z-index: 61; left: 50%; top: 50%; width: min(940px, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow-y: auto; transform: translate(-50%, -50%); background: #201e1d; color: #ffffff; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); box-shadow: 0 40px 120px rgba(0,0,0,0.5); animation: oPop 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;">
+      <div data-pop-img="" style="position: relative; min-height: 420px; overflow: hidden;">
+        <img src="web/cube.jpg" alt="A mirrored Reflecta home on its deck" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 50%; display: block; animation: oZoom 9s ease-out both;">
+        <div style="position: absolute; inset: 0; background: linear-gradient(rgba(20,18,17,0) 45%, rgba(20,18,17,0.85));"></div>
+        <div style="position: absolute; left: 28px; right: 28px; bottom: 26px; display: flex; flex-direction: column; gap: 4px;">
+          <span style="font-size: 72px; font-weight: 800; letter-spacing: -0.05em; line-height: 0.9;">Free</span>
+          <span style="font-size: 15px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #F5B01A;">Origin home guide</span>
+        </div>
+      </div>
+      <div style="position: relative; padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; gap: 18px; overflow: hidden;">
+        <svg viewBox="0 0 100 100" aria-hidden="true" style="position: absolute; right: -90px; top: -90px; width: 300px; height: 300px; opacity: 0.16; animation: oSpin 40s linear infinite; pointer-events: none;">
+          <sc-for list="{{ rays }}" as="r" hint-placeholder-count="16"><line x1="{{ r.x1 }}" y1="{{ r.y1 }}" x2="{{ r.x2 }}" y2="{{ r.y2 }}" stroke="#ED6A11" stroke-width="5.2"></line></sc-for>
+        </svg>
+        <button onClick="{{ closePop }}" aria-label="Close" style="position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border: 0; background: transparent; color: #c9c4c1; font-size: 26px; line-height: 1; cursor: pointer;" style-hover="color: #ffffff;">×</button>
+        <sc-if value="{{ popStep1 }}" hint-placeholder-val="{{ true }}">
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11; position: relative;">Free Origin home guide</span>
+          <h3 id="pop-title" style="margin: 0; font-size: clamp(32px, 3.6vw, 44px); font-weight: 700; line-height: 1; letter-spacing: -0.04em; text-wrap: balance; position: relative;">Go back to where it all began.</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #c9c4c1; position: relative;">Every model, every price, and the real cost from idea to keys. Free, plus our 5-day email course.</p>
+          <form onSubmit="{{ popSubmit }}" style="display: flex; flex-direction: column; gap: 10px; margin: 6px 0 0; position: relative;">
+            <input type="email" required="" autocomplete="email" placeholder="you@email.com" aria-label="Email" value="{{ email }}" onChange="{{ setEmail }}" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 18px; padding: 16px 18px; border: 2px solid #4a4542; border-radius: 4px; background: #141211; color: #ffffff; outline: none;" style-focus="border-color: #ED6A11;">
+            <button type="submit" style="font: inherit; font-size: 16px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #ED6A11; border: 0; border-radius: 4px; padding: 18px 20px; cursor: pointer;" style-hover="background: #D45A08;">Send my free guide</button>
+          </form>
+          <button onClick="{{ closePop }}" style="font: inherit; font-size: 14px; color: #8c8683; background: none; border: 0; padding: 4px 0; cursor: pointer; text-align: left; text-decoration: underline; text-underline-offset: 3px; position: relative;" style-hover="color: #c9c4c1;">No thanks</button>
+          <span style="font-size: 13px; color: #8c8683; position: relative;">No spam. Unsubscribe any time.</span>
+        </sc-if>
+        <sc-if value="{{ popStep2 }}" hint-placeholder-val="{{ false }}">
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #F5B01A; position: relative;">Your guide is on its way</span>
+          <h3 style="margin: 0; font-size: clamp(30px, 3.4vw, 40px); font-weight: 700; line-height: 1.02; letter-spacing: -0.04em; position: relative;">Which home are you dreaming of?</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #c9c4c1; position: relative;">We’ll send the price sheet for that one.</p>
+          <div style="display: flex; flex-direction: column; gap: 10px; position: relative;">
+            <sc-for list="{{ popModels }}" as="m" hint-placeholder-count="3">
+              <button onClick="{{ m.pick }}" style="font: inherit; display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; text-align: left; padding: 16px 18px; border: 2px solid #4a4542; border-radius: 4px; background: transparent; color: #ffffff; cursor: pointer;" style-hover="border-color: #ED6A11; background: rgba(237,106,17,0.08);">
+                <span style="display: flex; flex-direction: column; gap: 2px;"><span style="font-size: 18px; font-weight: 700;">{{ m.name }}</span><span style="font-size: 14px; color: #c9c4c1;">{{ m.note }}</span></span>
+                <span style="font-size: 15px; font-weight: 700; color: #ED6A11; white-space: nowrap;">{{ m.price }}</span>
+              </button>
+            </sc-for>
+          </div>
+        </sc-if>
+        <sc-if value="{{ popStep3 }}" hint-placeholder-val="{{ false }}">
+          <img src="logo/mark-gradient.svg" alt="" style="width: 64px; height: 64px; display: block; position: relative;">
+          <h3 style="margin: 0; font-size: clamp(30px, 3.4vw, 40px); font-weight: 700; line-height: 1.02; letter-spacing: -0.04em; position: relative;">You’re in.</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #c9c4c1; position: relative;">Your guide and the {{ popModelName }} price sheet are on their way to {{ email }}.</p>
+          <a href="/#adu" style="font-size: 16px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #ED6A11; border-radius: 4px; padding: 18px 20px; text-decoration: none; position: relative;" style-hover="background: #D45A08; color: #ffffff;">See the homes</a>
+        </sc-if>
+      </div>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const CHAIN = ['You', 'Architect', 'Engineer', 'General contractor', 'Subcontractors', 'Suppliers', 'Inspectors', 'Your home'];
+const STAGES = ['Dream', 'Plans', 'Quote', 'Build', 'Delays', 'Overruns', 'Move in'];
+const RAYS = (() => {
+  const out = [], TW = 16 * Math.PI / 180;
+  for (let i = 0; i < 16; i++) {
+    const a = -Math.PI / 2 + i * Math.PI / 8;
+    out.push({ x1: +(50 + 19 * Math.cos(a)).toFixed(2), y1: +(50 + 19 * Math.sin(a)).toFixed(2), x2: +(50 + 46 * Math.cos(a + TW)).toFixed(2), y2: +(50 + 46 * Math.sin(a + TW)).toFixed(2), delay: 200 + i * 70 });
+  }
+  return out;
+})();
+
+// Census/HUD median new-house sales price, annual average (FRED MSPUS), 1963-2025
+const COST = [18050,18925,20125,21500,22750,24800,25600,23475,25225,27525,32600,36050,39275,44225,48900,55850,62750,64750,68950,69225,75375,79950,84275,92025,104700,112225,120425,122300,119975,121375,126500,130425,133475,140250,145000,151925,160125,167550,173100,186025,192125,218150,236550,243750,244950,229550,215650,222700,224900,244400,266225,285775,294150,305125,322425,325275,320250,328150,383000,432950,426525,418975,415400];
+const CX = i => 70 + i * (930 / (COST.length - 1));
+const CY = v => 420 - v / 450000 * 400;
+const COST_LINE = COST.map((v, i) => (i ? 'L' : 'M') + CX(i).toFixed(1) + ' ' + CY(v).toFixed(1)).join(' ');
+const COST_AREA = COST_LINE + ` L${CX(COST.length - 1).toFixed(1)} 420 L70 420 Z`;
+
+// DEPLOY: paste your email/CRM webhook (Klaviyo, Mailchimp, HubSpot, Zapier...). Empty = log to console only.
+const LEAD_ENDPOINT = '';
+function sendLead(payload) {
+  const body = JSON.stringify({ ...payload, page: location.href, ts: new Date().toISOString() });
+  if (!LEAD_ENDPOINT) { console.info('[Origin lead]', body); return; }
+  try { fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, keepalive: true }).catch(() => {}); } catch (e) {}
+}
+const POP_KEY = 'origin_popup';
+// shares the subscribe flag with Origin Site v4
+const SITE_KEY = 'origin-site-v4';
+const POP_MODELS = [
+  { id: 'adu', name: 'Reflecta ADU', note: '20 m² · a mirror guest house for your backyard', price: 'From $55,000' },
+  { id: 'studio', name: 'Reflecta Studio', note: '28 m² · a complete home', price: 'From $75,000' },
+  { id: 'resort', name: 'Resort Home', note: 'From 60 m² · for hotels and resorts', price: 'Let’s talk' },
+  { id: 'villas', name: 'Origin Villas', note: 'Multi-bedroom luxury', price: 'Coming soon' }
+];
+
+class Component extends DCLogic {
+  state = { email: '', done: false, pop: 0, popModel: '' };
+  popAllowed() {
+    try {
+      const v = JSON.parse(localStorage.getItem(POP_KEY) || 'null');
+      try { if (JSON.parse(localStorage.getItem(SITE_KEY) || '{}').subscribed) return false; } catch (e) {}
+      if (!v) return true;
+      if (v.subscribed) return false;
+      return Date.now() - (v.closedAt || 0) > 7 * 864e5;
+    } catch (e) { return true; }
+  }
+  popRemember(obj) { try { localStorage.setItem(POP_KEY, JSON.stringify(obj)); if (obj.subscribed) { const o = JSON.parse(localStorage.getItem(SITE_KEY) || '{}'); localStorage.setItem(SITE_KEY, JSON.stringify({ ...o, subscribed: true })); } } catch (e) {} }
+  closePop = () => {
+    if (this.state.pop === 1) this.popRemember({ closedAt: Date.now() });
+    this.setState({ pop: 0 });
+  };
+  progressRef = React.createRef();
+  heroImgRef = React.createRef();
+  sunRef = React.createRef();
+  mirrorSecRef = React.createRef(); mirrorClipRef = React.createRef(); mirrorImgRef = React.createRef();
+  mirrorShadeRef = React.createRef(); mirrorTextRef = React.createRef(); mirrorIntroRef = React.createRef(); mirrorBarRef = React.createRef();
+  mirror(reduce) {
+    const sec = this.mirrorSecRef.current;
+    if (!sec) return;
+    const r = sec.getBoundingClientRect();
+    const p = reduce ? 1 : Math.max(0, Math.min(1, -r.top / Math.max(1, r.height - window.innerHeight)));
+    const ease = t => 1 - Math.pow(1 - t, 3);
+    const seg = (a, b) => Math.max(0, Math.min(1, (p - a) / (b - a)));
+    const open = ease(seg(0.05, 0.6));
+    const v = 14 * (1 - open), h = 44 * (1 - open);
+    if (this.mirrorClipRef.current) this.mirrorClipRef.current.style.clipPath = `inset(${v}% ${h}% ${v}% ${h}%)`;
+    if (this.mirrorImgRef.current) this.mirrorImgRef.current.style.transform = `scale(${1.3 - 0.3 * open})`;
+    if (this.mirrorShadeRef.current) this.mirrorShadeRef.current.style.opacity = String(seg(0.45, 0.7));
+    if (this.mirrorIntroRef.current) this.mirrorIntroRef.current.style.opacity = String(1 - seg(0.1, 0.35));
+    const t = ease(seg(0.6, 0.85));
+    if (this.mirrorTextRef.current) { this.mirrorTextRef.current.style.opacity = String(t); this.mirrorTextRef.current.style.transform = `translateY(${40 * (1 - t)}px)`; }
+    if (this.mirrorBarRef.current) this.mirrorBarRef.current.style.width = (p * 100).toFixed(1) + '%';
+  }
+
+  componentDidMount() {
+    if (this.popAllowed()) this.popTimer = setTimeout(() => { if (!this.state.done) this.setState({ pop: 1 }); }, 5000);
+    this.onKey = e => { if (e.key === 'Escape' && this.state.pop) this.closePop(); };
+    window.addEventListener('keydown', this.onKey);
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const els = [...document.querySelectorAll('[data-reveal]')];
+    if (!reduce && 'IntersectionObserver' in window) {
+      els.forEach(el => this.prep(el));
+      this.io = new IntersectionObserver(entries => entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        this.io.unobserve(en.target);
+        this.play(en.target);
+      }), { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+      els.forEach(el => this.io.observe(el));
+    }
+    this.onScroll = () => {
+      const h = document.documentElement;
+      const p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
+      if (this.progressRef.current) this.progressRef.current.style.width = (p * 100).toFixed(2) + '%';
+      if (!reduce && this.heroImgRef.current) this.heroImgRef.current.style.transform = `translateY(${Math.min(h.scrollTop, 1200) * 0.18}px)`;
+      const s = this.sunRef.current;
+      if (!reduce && s) {
+        const r = s.getBoundingClientRect();
+        const t = (window.innerHeight - r.top) / (window.innerHeight + r.height);
+        s.style.transform = `rotate(${(Math.max(0, Math.min(1, t)) - 0.5) * 50}deg)`;
+      }
+    };
+    const base = this.onScroll;
+    this.onScroll = () => { base(); this.mirror(reduce); };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    window.addEventListener('resize', this.onScroll);
+    this.onScroll();
+  }
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this.onScroll);
+    window.removeEventListener('resize', this.onScroll);
+    window.removeEventListener('keydown', this.onKey);
+    clearTimeout(this.popTimer);
+    if (this.io) this.io.disconnect();
+  }
+  prep(el) {
+    const k = el.getAttribute('data-reveal');
+    if (k === 'up') { el.style.opacity = '0'; el.style.transform = 'translateY(28px)'; }
+    else if (k === 'grow') { el.style.transform = 'scaleX(0)'; el.style.transformOrigin = 'left center'; }
+    else if (k === 'draw' && el.getTotalLength) { const L = el.getTotalLength(); el.style.strokeDasharray = L; el.style.strokeDashoffset = L; }
+    const c = el.getAttribute('data-count') ? el : el.querySelector('[data-count]');
+    if (c) c.textContent = '0';
+  }
+  play(el) {
+    const d = +(el.getAttribute('data-delay') || 0);
+    const k = el.getAttribute('data-reveal');
+    const ease = 'cubic-bezier(0.22, 1, 0.36, 1)';
+    setTimeout(() => {
+      if (k === 'up') { el.style.transition = `opacity 0.9s ${ease}, transform 0.9s ${ease}`; el.style.opacity = '1'; el.style.transform = 'none'; }
+      else if (k === 'grow') { el.style.transition = `transform 1.4s ${ease}`; el.style.transform = 'scaleX(1)'; }
+      else if (k === 'draw') { el.style.transition = `stroke-dashoffset 1.6s ${ease}`; el.style.strokeDashoffset = '0'; }
+      const c = el.getAttribute('data-count') ? el : el.querySelector('[data-count]');
+      if (c) this.count(c, +c.getAttribute('data-count'));
+    }, d);
+  }
+  count(node, to) {
+    const t0 = performance.now(), dur = 1400;
+    const step = now => {
+      const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      const n = Math.round(to * e);
+      node.textContent = node.getAttribute('data-money') ? n.toLocaleString('en-US') : String(n);
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+  renderVals() {
+    return {
+      progressRef: this.progressRef, heroImgRef: this.heroImgRef, sunRef: this.sunRef,
+      mirrorSecRef: this.mirrorSecRef, mirrorClipRef: this.mirrorClipRef, mirrorImgRef: this.mirrorImgRef, mirrorShadeRef: this.mirrorShadeRef,
+      mirrorTextRef: this.mirrorTextRef, mirrorIntroRef: this.mirrorIntroRef, mirrorBarRef: this.mirrorBarRef,
+      chain: CHAIN.map((name, i) => ({ name, delay: i * 90, arrow: i < CHAIN.length - 1, border: i === 0 || i === CHAIN.length - 1 ? '#ffffff' : '#4a4542', color: i === 0 || i === CHAIN.length - 1 ? '#ffffff' : '#c9c4c1' })),
+      stages: STAGES.map((name, i) => ({ name, x: 100 + i * 148.3 })),
+      rays: RAYS,
+      costLine: COST_LINE, costArea: COST_AREA,
+      costGrid: [100000, 200000, 300000, 400000].map(v => ({ y: CY(v), ty: CY(v) + 5, label: '$' + v / 1000 + 'K' })),
+      costYears: [1970, 1980, 1990, 2000, 2010, 2020].map(y => ({ x: CX(y - 1963), label: String(y) })),
+      costStart: { x: CX(0), y: CY(COST[0]), ly: CY(COST[0]) - 22 },
+      costEnd: { x: CX(COST.length - 1), y: CY(COST[COST.length - 1]), lx: CX(COST.length - 1) - 18, ly: CY(COST[COST.length - 1]) - 22 },
+      email: this.state.email, open: !this.state.done, done: this.state.done,
+      setEmail: e => this.setState({ email: e.target.value }),
+      submit: e => {
+        e.preventDefault();
+        if (!this.state.email.trim()) return;
+        sendLead({ source: 'story-footer', email: this.state.email.trim() });
+        this.popRemember({ subscribed: true });
+        clearTimeout(this.popTimer);
+        this.setState({ done: true });
+      },
+      popOpen: this.state.pop > 0, popStep1: this.state.pop === 1, popStep2: this.state.pop === 2, popStep3: this.state.pop === 3,
+      closePop: this.closePop,
+      popSubmit: e => {
+        e.preventDefault();
+        if (!this.state.email.trim()) return;
+        sendLead({ source: 'story-popup', step: 'email', email: this.state.email.trim() });
+        this.popRemember({ subscribed: true });
+        this.setState({ pop: 2, done: true });
+      },
+      popModels: POP_MODELS.map(m => ({ ...m, pick: () => { sendLead({ source: 'story-popup', step: 'interest', email: this.state.email.trim(), model: m.id }); this.setState({ pop: 3, popModel: m.name }); } })),
+      popModelName: this.state.popModel
+    };
+  }
+}
+</script>
+</body>
+</html>
