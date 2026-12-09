@@ -10,7 +10,15 @@ export async function beehiiv(path) {
   return r.json();
 }
 
+import { LOCAL_POSTS } from './_posts.js';
 export async function listPosts(page = 1, limit = 12) {
+  const j = await beehiiv(`/posts?status=confirmed&platform=all&audience=free&order_by=publish_date&direction=desc&limit=100&page=1`);
+  const remote = j ? (j.data || []).filter(p => !p.hidden_from_feed) : [];
+  const slugs = new Set(remote.map(p => p.slug));
+  const all = [...remote, ...LOCAL_POSTS.filter(p => !slugs.has(p.slug))].sort((a, b) => (b.publish_date || 0) - (a.publish_date || 0));
+  return { posts: all.slice((page - 1) * limit, page * limit), totalPages: Math.max(1, Math.ceil(all.length / limit)) };
+}
+async function listPostsOld(page = 1, limit = 12) {
   const j = await beehiiv(`/posts?status=confirmed&platform=all&audience=free&order_by=publish_date&direction=desc&limit=${limit}&page=${page}`);
   if (!j) return { posts: [], totalPages: 1 };
   const posts = (j.data || []).filter(p => !p.hidden_from_feed);
@@ -19,7 +27,7 @@ export async function listPosts(page = 1, limit = 12) {
 
 export async function getPost(slug) {
   const j = await beehiiv(`/posts?status=confirmed&audience=free&expand[]=free_web_content&slugs[]=${encodeURIComponent(slug)}`);
-  return j && j.data && j.data[0] ? j.data[0] : null;
+  return j && j.data && j.data[0] ? j.data[0] : (LOCAL_POSTS.find(p => p.slug === slug) || null);
 }
 
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -36,7 +44,7 @@ header .b{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:no
 form.sub{display:flex;flex-wrap:wrap;gap:10px;max-width:560px}form.sub input{flex:1 1 240px;min-width:0;font:inherit;font-size:18px;padding:16px 18px;border:2px solid #4a4542;border-radius:4px;background:#141211;color:#fff;outline:none}form.sub input:focus{border-color:#ED6A11}
 .ok{font-weight:700;color:#F5B01A;font-size:18px}.fine{font-size:13px;color:#8c8683}
 main{max-width:1100px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,5vw,72px)}
-.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px;align-items:center;text-decoration:none;color:#201e1d;margin-bottom:56px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 40px;align-items:center;text-decoration:none;color:#201e1d;margin-bottom:56px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 28px}
 .card{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:#201e1d}.card:hover h2,.feat:hover h2{color:#ED6A11}
 .ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:#201e1d}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -58,10 +66,10 @@ export function page({ title, description, canonical, image, jsonld, body, type 
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${canonical}">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta property="og:type" content="${type}"><meta property="og:site_name" content="Origin"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${esc(image || SITE + '/opengraph-image.png')}"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/logo/favicon.svg"><link rel="alternate" type="application/rss+xml" title="The Origin Journal" href="/blog/rss.xml">
+<link rel="icon" href="/logo/favicon.svg"><script src="/intro.js"></script><link rel="alternate" type="application/rss+xml" title="The Origin Blog" href="/blog/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&display=swap">
 <style>${CSS}</style>${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}</head><body>
-<header><a class="b" href="/"><img src="/logo/mark-gradient.svg" alt="" width="26" height="26">ORIGIN</a><nav><a href="/">Homes</a><a href="/story">Our story</a><a href="/blog">Journal</a><a class="btn" href="#subscribe" style="padding:11px 16px;font-size:13px">Subscribe</a></nav></header>
+<header><a class="b" href="/"><img src="/logo/mark-gradient.svg" alt="" width="26" height="26">ORIGIN</a><nav><a href="/">Homes</a><a href="/story">Our story</a><a href="/blog">Blog</a><a class="btn" href="#subscribe" style="padding:11px 16px;font-size:13px">Subscribe</a></nav></header>
 ${body}
 <footer><span>© ${new Date().getFullYear()} Origin. All rights reserved.</span><span style="display:flex;gap:18px"><a href="/">Homes</a><a href="/guides">Guides</a><a href="/blog/rss.xml">RSS</a></span></footer>
 <script>${SUB_JS}</script></body></html>`;

@@ -4,7 +4,7 @@ export default async function handler(req, res) {
   const p = Math.max(1, parseInt(req.query.page || '1', 10) || 1);
   const { posts, totalPages } = await listPosts(p, 13);
   const card = (x, feat) => `<a class="${feat ? 'feat' : 'card'}" href="/blog/${esc(x.slug)}">
-  ${x.thumbnail_url ? `<div class="ph"><img src="${esc(x.thumbnail_url)}" alt="" loading="${feat ? 'eager' : 'lazy'}"></div>` : ''}
+  ${x.thumbnail_url ? `<div class="ph"><img src="${esc(x.thumbnail_url)}" alt="${esc(x.thumbnail_alt || x.title)}" loading="${feat ? 'eager' : 'lazy'}"></div>` : ''}
   <div style="display:flex;flex-direction:column;gap:12px"><span class="meta">${feat ? 'Latest' : esc(fmtDate(x.publish_date))}</span><h2>${esc(x.title)}</h2>${x.subtitle ? `<p>${esc(x.subtitle)}</p>` : ''}<span style="font-weight:800;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#ED6A11">Read article →</span></div></a>`;
   const [first, ...rest] = posts;
   const list = posts.length

@@ -17,4 +17,10 @@
 - [Homes](https://originhomes.studio/): models, prices, rental calculator, free 5-day course
 - [Our story](https://originhomes.studio/story): why Jose moved the building site into a factory
 - [Guides](https://originhomes.studio/guides): ADU costs, prefab vs. site-built, glamping returns, what happens after you order
-- [The Origin Journal](https://originhomes.studio/blog): weekly newsletter on luxury homes, ADUs and resorts (also at /blog/rss.xml)
+- [The Origin Blog](https://originhomes.studio/blog): weekly articles on luxury homes, ADUs, tiny homes and resorts (also at /blog/rss.xml)
+- [What a backyard ADU really costs in 2027](https://originhomes.studio/blog/adu-cost-2027)
+- [Prefab vs. site-built: where the 60% goes](https://originhomes.studio/blog/where-the-60-goes)
+- [Can a mirror cabin pay for itself?](https://originhomes.studio/blog/glamping-rental-math)
+- [What is a mirror house?](https://originhomes.studio/blog/what-is-a-mirror-house)
+- [How to open a glamping resort without a building site](https://originhomes.studio/blog/open-a-glamping-resort)
+- [Ordered a factory-built home. What happens next?](https://originhomes.studio/blog/after-you-order)

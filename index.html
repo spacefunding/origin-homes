@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="./support.js"></script>
+<script src="/intro.js"></script>
 </head>
 <body>
 <x-dc>
@@ -22,7 +23,7 @@
 <meta property="og:url" content="https://originhomes.studio/">
 <meta property="og:image" content="https://originhomes.studio/opengraph-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="alternate" type="application/rss+xml" title="Origin Journal" href="/blog/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="Origin Blog" href="/blog/rss.xml">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://originhomes.studio/#org","name":"Origin","url":"https://originhomes.studio/","logo":"https://originhomes.studio/logo/mark-gradient.svg","description":"Origin designs and builds luxury mirror homes in its own factory and delivers them anywhere in the world. Home of Reflecta.","founder":{"@type":"Person","name":"Jose Ruiz"}},{"@type":"WebSite","@id":"https://originhomes.studio/#site","url":"https://originhomes.studio/","name":"Origin","publisher":{"@id":"https://originhomes.studio/#org"}},{"@type":"Product","name":"Reflecta ADU","brand":{"@id":"https://originhomes.studio/#org"},"description":"A 20 m² mirrored guest house (ADU) built in Origin's factory and delivered complete.","offers":{"@type":"Offer","price":"55000","priceCurrency":"USD","availability":"https://schema.org/PreOrder","url":"https://originhomes.studio/#adu"}},{"@type":"Product","name":"Reflecta Studio","brand":{"@id":"https://originhomes.studio/#org"},"description":"A complete 28 m² mirror home with bedroom, bathroom and kitchen, built in Origin's factory.","offers":{"@type":"Offer","price":"75000","priceCurrency":"USD","availability":"https://schema.org/PreOrder","url":"https://originhomes.studio/#studio"}},{"@type":"Product","name":"Resort Home","brand":{"@id":"https://originhomes.studio/#org"},"description":"Custom mirror homes from 60 m² for hotels, resorts and glamping sites, 1 to 100 units.","url":"https://originhomes.studio/#resort"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap">
@@ -163,7 +164,7 @@
     </div>
   </section>
 
-  <section id="why" style="scroll-margin-top: 60px; background: #f3f2f2; color: #201e1d; padding: clamp(72px, 10vw, 150px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: clamp(40px, 5vw, 64px);">
+  <section id="why" style="scroll-margin-top: 72px; background: #f3f2f2; color: #201e1d; padding: clamp(72px, 10vw, 150px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: clamp(40px, 5vw, 64px);">
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px clamp(40px, 6vw, 96px); align-items: end;">
       <div style="display: flex; flex-direction: column; gap: 18px;">
         <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #ED6A11;">Why Origin</span>
@@ -177,7 +178,7 @@
       <div data-reveal="up" data-delay="200" style="padding: 28px 0 0 0; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: clamp(56px, 6vw, 96px); font-weight: 800; letter-spacing: -0.05em; line-height: 0.9; color: #ED6A11;">0</span><span style="font-size: 18px; color: #3d3937;">contractors or middlemen</span></div>
     </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px;">
-      <div style="position: relative; min-height: 360px; overflow: hidden;"><img src="web/factory-1.jpg" alt="Mirror panels being fitted in the Origin factory" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;"></div>
+      <div style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #201e1d;"><img src="web/factory-1.jpg" alt="Mirror panels being fitted in the Origin factory" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;"></div>
       <div style="display: flex; flex-direction: column; border-top: 2px solid #201e1d;">
         <div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 12px; padding: 14px 0; border-bottom: 1px solid #d6d1ce; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #5f5a57;"><span></span><span>Building on site</span><span style="color: #ED6A11;">Origin</span></div>
         <div data-reveal="up" data-delay="100" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 12px; padding: 18px 0; border-bottom: 1px solid #d6d1ce; font-size: 17px;"><span style="font-weight: 700;">Time</span><span style="color: #5f5a57;">12 to 24 months</span><span style="font-weight: 700;">90 days</span></div>
@@ -301,23 +302,23 @@
   <section id="journal" style="background: #f3f2f2; color: #201e1d; padding: clamp(64px, 9vw, 130px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: 40px;">
     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px;">
       <div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px;">
-        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #ED6A11;">The Origin Journal</span>
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #ED6A11;">The Origin Blog</span>
         <h2 style="margin: 0; font-size: clamp(38px, 5vw, 72px); font-weight: 700; line-height: 0.98; letter-spacing: -0.05em; text-wrap: balance;">Straight answers before you build.</h2>
       </div>
-      <a href="/guides" style="font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #201e1d; border-radius: 4px; padding: 16px 22px; text-decoration: none;" style-hover="background: #ED6A11; color: #ffffff;">All articles</a>
+      <a href="/blog" style="font-size: 14px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #ffffff; background: #201e1d; border-radius: 4px; padding: 16px 22px; text-decoration: none;" style-hover="background: #ED6A11; color: #ffffff;">All articles</a>
     </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 28px;">
-        <a href="/guides#adu-cost" style="display: flex; flex-direction: column; gap: 14px; color: #201e1d; text-decoration: none;" style-hover="color: #ED6A11;">
+        <a href="/blog/adu-cost-2027" style="display: flex; flex-direction: column; gap: 14px; color: #201e1d; text-decoration: none;" style-hover="color: #ED6A11;">
           <div style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #e4e0de;"><img src="web/adu-coast.jpg" alt="" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;"></div>
           <span style="font-size: 12px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #ED6A11;">Costs</span>
           <span style="font-size: clamp(22px, 2vw, 28px); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance;">What a backyard ADU really costs in 2027</span>
         </a>
-        <a href="/guides#where-the-60-goes" style="display: flex; flex-direction: column; gap: 14px; color: #201e1d; text-decoration: none;" style-hover="color: #ED6A11;">
+        <a href="/blog/where-the-60-goes" style="display: flex; flex-direction: column; gap: 14px; color: #201e1d; text-decoration: none;" style-hover="color: #ED6A11;">
           <div style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #e4e0de;"><img src="web/factory-2.jpg" alt="" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;"></div>
           <span style="font-size: 12px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #ED6A11;">Building</span>
           <span style="font-size: clamp(22px, 2vw, 28px); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance;">Prefab vs. site-built: where the 60% goes</span>
         </a>
-        <a href="/guides#glamping-rental-math" style="display: flex; flex-direction: column; gap: 14px; color: #201e1d; text-decoration: none;" style-hover="color: #ED6A11;">
+        <a href="/blog/glamping-rental-math" style="display: flex; flex-direction: column; gap: 14px; color: #201e1d; text-decoration: none;" style-hover="color: #ED6A11;">
           <div style="position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #e4e0de;"><img src="web/resort-dunes.jpg" alt="" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;"></div>
           <span style="font-size: 12px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #ED6A11;">Investing</span>
           <span style="font-size: clamp(22px, 2vw, 28px); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance;">Can a mirror cabin pay for itself?</span>

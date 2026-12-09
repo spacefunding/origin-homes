@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="./support.js"></script>
+<script src="/intro.js"></script>
+<style>@media (max-width: 760px) { img[data-hero-jose] { object-position: 100% 40% !important; } }</style>
 </head>
 <body>
 <x-dc>
@@ -55,7 +57,7 @@
   </header>
 
   <section style="position: relative; min-height: 100vh; overflow: hidden; display: flex; align-items: flex-end;">
-    <img ref="{{ heroImgRef }}" src="https://cdn.reflecta.homes/reflecta/story-hero-2.jpg" alt="Jose with a Reflecta frame and its mirrored wall inside the Origin factory" style="position: absolute; inset: -6% 0 0 0; width: 100%; height: 106%; object-fit: cover; display: block; will-change: transform;">
+    <img ref="{{ heroImgRef }}" data-hero-jose="" src="https://cdn.reflecta.homes/reflecta/story-hero-2.jpg" alt="Jose with a Reflecta frame and its mirrored wall inside the Origin factory" style="position: absolute; inset: -6% 0 0 0; width: 100%; height: 106%; object-fit: cover; display: block; will-change: transform;">
     <div style="position: absolute; inset: 0; background: linear-gradient(rgba(20,18,17,0.35), rgba(20,18,17,0.55) 45%, rgba(20,18,17,0.94));"></div>
     <div style="position: relative; padding: 0 clamp(20px, 5vw, 72px) clamp(64px, 11vh, 120px); display: flex; flex-direction: column; gap: 28px; width: 100%; box-sizing: border-box;">
       <span data-reveal="up" style="font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #ED6A11;">Our story</span>
@@ -392,7 +394,7 @@ const COST_LINE = COST.map((v, i) => (i ? 'L' : 'M') + CX(i).toFixed(1) + ' ' + 
 const COST_AREA = COST_LINE + ` L${CX(COST.length - 1).toFixed(1)} 420 L70 420 Z`;
 
 // DEPLOY: paste your email/CRM webhook (Klaviyo, Mailchimp, HubSpot, Zapier...). Empty = log to console only.
-const LEAD_ENDPOINT = '';
+const LEAD_ENDPOINT = /originhomes\.studio$|vercel\.app$/.test(location.hostname) ? '/api/subscribe' : '';
 function sendLead(payload) {
   const body = JSON.stringify({ ...payload, page: location.href, ts: new Date().toISOString() });
   if (!LEAD_ENDPOINT) { console.info('[Origin lead]', body); return; }

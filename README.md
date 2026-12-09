@@ -41,3 +41,13 @@ Nothing to do: originhomes.studio and www are already connected to reflecta-2.
 ## Notes
 - Upload `opengraph-image.png` (1200×630) to the root for link previews.
 - Pages render with JavaScript; Google indexes them. For maximum AI-crawler coverage, keep `llms.txt` updated when prices change.
+
+## Automations by home
+Every sign-up gets a **Home** custom field (Reflecta ADU, Reflecta Studio, Resort Home, Origin Villas, General) and is enrolled in that home's beehiiv automation.
+In beehiiv: create the **Home** text field, build one automation per home with the trigger **Added by API**, copy each automation ID (starts with aut_), and add them in Vercel:
+- BEEHIIV_AUTOMATION_ADU
+- BEEHIIV_AUTOMATION_STUDIO
+- BEEHIIV_AUTOMATION_RESORT
+- BEEHIIV_AUTOMATION_VILLAS
+- BEEHIIV_AUTOMATION_GENERAL
+Any that are empty are skipped; the subscriber is still added.
