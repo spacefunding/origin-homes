@@ -7,7 +7,7 @@ const post = (slug, date, img, alt, title, subtitle, html, faqs) => ({ slug, tit
 export const LOCAL_POSTS = [
 post('adu-cost-2027', 'Dec 08, 2026', 'adu-coast.jpg', 'Two black Reflecta ADUs among pines reflecting the ocean',
 'What a Backyard ADU Really Costs in 2027', 'The four lines on every ADU budget, and why site-built guest houses run over.',
-`<p><strong>Short answer:</strong> a Reflecta ADU starts at $55,000 for 20 m², and the 28 m² Reflecta Studio starts at $75,000. Both are built complete in our factory. Your total also depends on the foundation, delivery to your land, and connecting water and power.</p>
+`<p><strong>Short answer:</strong> a Reflecta ADU starts at $65,000 for 20 m², and the 28 m² Reflecta Studio starts at $85,000. Both are built complete in our factory. Your total also depends on the foundation, delivery to your land, and connecting water and power.</p>
 <h2>The four lines on every ADU budget</h2>
 <p>Every accessory dwelling unit, whether it is built on site or in a factory, ends up with the same four costs. Ask any builder to show you all four before you compare prices.</p>
 <p><strong>1. The home itself.</strong> With a factory-built ADU this is a fixed number agreed when you sign. With a site-built ADU it is an estimate that moves as the project moves.</p>
@@ -21,7 +21,7 @@ post('adu-cost-2027', 'Dec 08, 2026', 'adu-coast.jpg', 'Two black Reflecta ADUs 
 <p>Put both quotes side by side and check that each covers the same four lines. A low headline price often leaves out the foundation or the connections. Then ask how long the home takes to build and what happens to the price if that date slips.</p>
 <h2>What a Reflecta ADU includes</h2>
 <p>A Reflecta ADU arrives finished: mirrored glass walls, bathroom, kitchenette, lighting and climate control are installed in the factory. On site, the work is the foundation, setting the home and connecting utilities.</p>`,
-[['How much does a backyard ADU cost in 2027?', 'A Reflecta ADU starts at $55,000 for 20 m² and the 28 m² Reflecta Studio starts at $75,000. Add your foundation, delivery, utility connections and local permit fees to get the full budget.'],
+[['How much does a backyard ADU cost in 2027?', 'A Reflecta ADU starts at $65,000 for 20 m² and the 28 m² Reflecta Studio starts at $85,000. Add your foundation, delivery, utility connections and local permit fees to get the full budget.'],
  ['Is a prefab ADU cheaper than a site-built one?', 'Usually, yes. Building in a factory removes most contractor margins, weather delays and rework. Origin homes cost up to 60% less than a comparable site-built home.'],
  ['How long does it take to get an ADU?', 'An Origin home takes about 90 days from order to delivery. Permits and site preparation run at the same time as the build.']]),
 
