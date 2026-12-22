@@ -20,7 +20,14 @@ Then redeploy. In beehiiv → Audience → Custom fields, create: **First Name**
 Every form (popup, guide wizard, exit popup, sticky bar, course, villas, gated spec sheets, final CTA, blog) posts to `/api/subscribe`. "Signup Form" tells you which form each subscriber came from.
 Test: submit a form on the live site, then check beehiiv → Subscribers.
 
-## 3b. Blog (beehiiv → /blog, same as spacefunding.us)
+## 3b. Blog (beehiiv → /blog)
+Every newsletter you publish in beehiiv (Email, Web, or both) is republished automatically at originhomes.studio/blog/<slug> within 10 minutes. Email-only issues use the email version.
+- Questions written as headings (e.g. "How much does an ADU cost?") become FAQ schema for Google and AI answers.
+- Each article gets author, breadcrumbs, reading time, related articles and links to the keyword pages.
+- Health check: originhomes.studio/api/health shows whether beehiiv is connected and how many posts are live.
+- Keyword pages: /adu, /mirror-homes, /prefab-luxury-homes, /glamping-cabins.
+- /llms.txt, /sitemap.xml and /blog/rss.xml (full text) rebuild themselves from the live posts.
+
 The blog reads your beehiiv posts with the same two keys. No extra setup.
 - Publish a post in beehiiv (Web, or Email and Web) → it appears at originhomes.studio/blog within 10 minutes, at /blog/<post-slug>.
 - Every page is rendered on the server with title, description, canonical URL, Open Graph image and BlogPosting schema, so Google and AI search read the full article.

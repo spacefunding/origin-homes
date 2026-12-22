@@ -1,7 +1,12 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
-# AI search crawlers are welcome
+# Search and AI search crawlers are welcome
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
 User-agent: GPTBot
 Allow: /
 User-agent: OAI-SearchBot
@@ -12,9 +17,21 @@ User-agent: ClaudeBot
 Allow: /
 User-agent: Claude-SearchBot
 Allow: /
+User-agent: Claude-User
+Allow: /
 User-agent: PerplexityBot
 Allow: /
+User-agent: Perplexity-User
+Allow: /
 User-agent: Google-Extended
+Allow: /
+User-agent: Applebot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: DuckAssistBot
+Allow: /
+User-agent: meta-externalagent
 Allow: /
 
 Sitemap: https://originhomes.studio/sitemap.xml

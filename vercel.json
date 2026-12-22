@@ -3,6 +3,26 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/llms.txt",
+      "destination": "/api/llms"
+    },
+    {
+      "source": "/adu",
+      "destination": "/api/landing?p=adu"
+    },
+    {
+      "source": "/mirror-homes",
+      "destination": "/api/landing?p=mirror-homes"
+    },
+    {
+      "source": "/prefab-luxury-homes",
+      "destination": "/api/landing?p=prefab-luxury-homes"
+    },
+    {
+      "source": "/glamping-cabins",
+      "destination": "/api/landing?p=glamping-cabins"
+    },
+    {
       "source": "/blog",
       "destination": "/api/blog"
     },
