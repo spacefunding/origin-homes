@@ -62,5 +62,32 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/models",
+      "destination": "/#adu",
+      "permanent": false
+    },
+    {
+      "source": "/reserve",
+      "destination": "/#adu",
+      "permanent": false
+    },
+    {
+      "source": "/how-it-works",
+      "destination": "/blog/after-you-order",
+      "permanent": false
+    },
+    {
+      "source": "/hotels",
+      "destination": "/glamping-cabins",
+      "permanent": false
+    },
+    {
+      "source": "/contact",
+      "destination": "mailto:jose@originhomes.studio",
+      "permanent": false
+    }
   ]
 }
